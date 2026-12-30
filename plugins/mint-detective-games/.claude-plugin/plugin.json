@@ -2,7 +2,7 @@
   "name": "mint-detective-games",
   "displayName": "Murder Mystery & Escape Room: Detective Games in 3D by Mint",
   "version": "1.0.0",
-  "description": "Play a murder mystery, an escape room or a five-minute detective puzzle with Claude. The evidence lies in front of you in 3D: turn the dead man's watch, the laptop or the old telephone and find the clue yourself. 31 short cases, six longer ones, three escape rooms, and a complete murder mystery party for 5 to 10 guests with roles, cards and solution. Alone, as a couple, with children or for a class, in any language. Free, no account needed.",
+  "description": "Play a murder mystery, an escape room or a five-minute detective puzzle with Claude. The evidence is right there in 3D: turn the dead man's watch, the laptop or the old telephone and find the clue yourself. 31 short cases, six longer ones, three escape rooms, and a complete murder mystery party for 5 to 10 guests with roles, cards and the solution. Play alone, as a couple, with kids or with a class, in any language. Free, no account needed.",
   "author": {
     "name": "FKR Inc",
     "url": "https://mint.gg"
@@ -10,10 +10,26 @@
   "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-detective-games",
   "repository": "https://github.com/mintdotgg/claude-plugins",
   "license": "MIT",
-  "keywords": ["murder-mystery", "escape-room", "detective", "whodunit", "party-game", "riddles", "logic-puzzle", "mystery-game", "family", "3d"],
+  "keywords": [
+    "murder-mystery",
+    "escape-room",
+    "detective",
+    "whodunit",
+    "party-game",
+    "riddles",
+    "logic-puzzle",
+    "mystery-game",
+    "family",
+    "3d"
+  ],
   "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-detective-games#readme",
   "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
   "privacyPolicyUrl": "https://docs.mint.gg/privacy",
   "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
-  "classification": {"life_area": "games", "object_acted_on": ["problems-puzzles"]}
+  "classification": {
+    "life_area": "games",
+    "object_acted_on": [
+      "problems-puzzles"
+    ]
+  }
 }

@@ -1,14 +1,14 @@
 # Murder Mystery & Escape Room: Detective Games in 3D by Mint
 
-"The watch in his pocket stopped at nine minutes past one," says the constable. "So that is when it happened." The watch lies in the chat, you turn it, and something about it is wrong. Claude tells the case and plays the suspects, you ask the questions, and what counts as evidence can be looked at from all sides. No account, no API key and no payment.
+"The watch in his pocket stopped at nine minutes past one," says the constable. "So that's when it happened." The watch is right there in the chat. You turn it, and something about it is wrong. Claude tells the story and plays the suspects, you ask the questions, and every piece of evidence can be looked at from all sides. No account, no API key and no payment.
 
-In the Claude apps open **Plugins** and search for "murder mystery". If the plugin's page does not say **Connected** under **Connectors** after you have added it, press **Connect** there once. In Claude Code it stands in the marketplace `mintdotgg/claude-plugins`.
+In the Claude apps, open **Plugins** and search for "murder mystery". Once you've added it, look under **Connectors** on the plugin's page: if it doesn't say **Connected**, press **Connect** once. In Claude Code it's in the marketplace `mintdotgg/claude-plugins`.
 
 ## Ask for it
 
 - "Give me a five-minute case."
 - "Let's play a murder mystery, I have an hour."
-- "We are two and like escape rooms."
+- "There are two of us, and we like escape rooms."
 - "A murder mystery party for eight guests on Saturday, please, with everything to print."
 - "An escape room for my daughter's birthday. She is 8 and loves pirates."
 - "An escape room about fractions for my class, 45 minutes."
@@ -18,7 +18,7 @@ In the Claude apps open **Plugins** and search for "murder mystery". If the plug
 
 | | | |
 | --- | --- | --- |
-| **31 short cases** | One object, one lie. "The power went out at ten past ten, you can see it, the clock stopped." Turn the clock. One for each day of the month | 5 min each |
+| **31 short cases** | One object, one lie. "I put the fire out myself, the whole bottle!" Turn the extinguisher. One for each day of the month | 5 min each |
 | **Nine minutes past one** | Murder in a house full of stopped clocks | 40 min |
 | **Everzbodz knows** | A blackmail letter with a strange mistake | 30 min |
 | **The tooth that was not stolen** | A museum, a shark's tooth and no thief. From 8 years | 25 min |
@@ -34,7 +34,7 @@ The objects are CC0 models by Kenney, Poly Haven, Quaternius and the Smithsonian
 ## Good to know
 
 - The solutions stand in the files of the skill. Do not read them if you want to play.
-- Claude forgets a chat when it ends. When you stop it gives you a save line; paste it next time.
+- Claude doesn't remember a chat once it's over. It gives you a save line; paste it next time.
 - The objects stand still, and the viewer shows their plain name. After about ten objects in one chat an older one may go blank. The case goes on.
 - No blood and no real crimes. With children nobody dies.
 

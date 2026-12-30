@@ -61,7 +61,7 @@
     {
       "name": "mint-detective-games",
       "source": "./plugins/mint-detective-games",
-      "description": "Play a murder mystery, an escape room or a five-minute detective puzzle with Claude. The evidence lies in front of you in 3D: turn the dead man's watch, the laptop or the old telephone and find the clue yourself. 31 short cases, six longer ones, three escape rooms, and a complete murder mystery party for 5 to 10 guests with roles, cards and solution. Alone, as a couple, with children or for a class, in any language. Free, no account needed.",
+      "description": "Play a murder mystery, an escape room or a five-minute detective puzzle with Claude. The evidence is right there in 3D: turn the dead man's watch, the laptop or the old telephone and find the clue yourself. 31 short cases, six longer ones, three escape rooms, and a complete murder mystery party for 5 to 10 guests with roles, cards and the solution. Play alone, as a couple, with kids or with a class, in any language. Free, no account needed.",
       "version": "1.0.0",
       "author": {
         "name": "FKR Inc",

@@ -19,7 +19,7 @@ In the chat: tell what lies in the room, open an object when they pick it up, an
 
 For children. Count aloud together. Every wrong number makes the parrot laugh.
 
-**Opening.** On the beach lies a chest, and before it sits a pirate who is very sad. `pirate-skeleton-character`. Something is missing from him. What? (**turn:** his head!) "It is in my chest, and I have forgotten how one opens it."
+**Opening.** On the beach lies a chest, and before it sits a pirate who is very sad. `pirate-skeleton-character`. Something is missing from him. What? (**turn:** his head!) "It's in my chest, and I've forgotten how to open it."
 1. **The first lock wants two numbers from my boat:** first the benches, then the oars. `pirate-rowboat`: three benches, two oars, **32**.
 2. **The second lock is my friend the shark, and he wants to hear a word:** "What gleams at the back of my head?" `shark-pirate`. **turn:** in the fin a gold ring. **Ring!**
 3. **Open!** `pirate-gold-chest`. How many piles of coins stand around it? **Eight.** How many purple bottles lie in the gold? **Two.** And what else lies there? **The head!**

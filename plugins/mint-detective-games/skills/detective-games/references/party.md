@@ -35,7 +35,7 @@ That is the whole trick: **at half past eleven everybody was alone but the docto
 
 ### The dark minute
 
-Play it for real. Before it you read: "It is five to twelve. The forty guests have gone up to the river for the fireworks, and the door to the street is bolted. Now only the friends of the house are here, as every year. We are waiting for Leo." Glasses in the hand, somebody at the switch, light off, sixty seconds. Everybody does aloud what the card says, the whole time. Light on, cheers, a toast (`cocktail`). Then you read:
+Play it for real. Before it you read: "It's five to twelve. The forty guests have gone up to the river for the fireworks, and the door to the street is bolted. Now only the friends of the house are here, as every year. We're waiting for Leo." Glasses in the hand, somebody at the switch, light off, sixty seconds. Everybody does aloud what the card says, the whole time. Light on, cheers, a toast (`cocktail`). Then you read:
 
 > "At five past twelve Frankie takes Leo his glass and comes back without it. Leo Marchetti sits at his desk and will not get up again. Somebody has struck him down, and the candlestick lies beside him on the floor. The guests have gone, and the door to the street is still bolted from the inside. So it was somebody at this table. Is there a doctor?"
 
