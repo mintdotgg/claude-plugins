@@ -9,6 +9,31 @@
   },
   "plugins": [
     {
+      "name": "mint-bedtime-stories",
+      "source": "./plugins/mint-bedtime-stories",
+      "description": "Bedtime stories in which your child is the hero. Tell Claude who is listening and what they like today, and it makes up a good night story with you, in any language, for ages 2 to 10. The fox, the lantern or the little boat of the story stands in the chat in 3D, and your child can turn it. Short or long, with small questions and a calm end, and one line that lets the story go on tomorrow night. For parents and grandparents. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-bedtime-stories",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "bedtime-stories",
+        "kids",
+        "children",
+        "stories",
+        "storytelling",
+        "good-night-story",
+        "parents",
+        "fairy-tales",
+        "family",
+        "3d"
+      ]
+    },
+    {
       "name": "mint-text-adventure",
       "source": "./plugins/mint-text-adventure",
       "description": "Play a text adventure or a role-playing game with Claude as your game master. When you open the treasure chest, meet the dragon or reach the castle, it stands before you in 3D and you can turn it. A dungeon, pirates, a haunted graveyard, a space station, an escape room or dinosaurs: alone, with friends or with your children, with dice, hit points, inventory, real choices, and a few lines that save your game for tomorrow. Free, no account needed.",

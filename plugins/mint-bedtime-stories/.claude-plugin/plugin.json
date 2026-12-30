@@ -1,0 +1,19 @@
+{
+  "name": "mint-bedtime-stories",
+  "displayName": "Bedtime Stories for Kids in 3D by Mint",
+  "version": "1.0.0",
+  "description": "Bedtime stories in which your child is the hero. Tell Claude who is listening and what they like today, and it makes up a good night story with you, in any language, for ages 2 to 10. The fox, the lantern or the little boat of the story stands in the chat in 3D, and your child can turn it. Short or long, with small questions and a calm end, and one line that lets the story go on tomorrow night. For parents and grandparents. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-bedtime-stories",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": ["bedtime-stories", "kids", "children", "stories", "storytelling", "good-night-story", "parents", "fairy-tales", "family", "3d"],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-bedtime-stories#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {"life_area": "family-relationships", "object_acted_on": ["books"]}
+}
