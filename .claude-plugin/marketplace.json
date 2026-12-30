@@ -5,7 +5,7 @@
     "url": "https://mint.gg"
   },
   "metadata": {
-    "description": "Games, stories and lessons for Claude's chat, with things that you can turn in 3D. By Mint."
+    "description": "Games, stories, lessons and tools for Claude's chat, with things that you can turn in 3D. By Mint."
   },
   "plugins": [
     {
@@ -55,6 +55,31 @@
         "still-life",
         "education",
         "kids",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-room-planner",
+      "source": "./plugins/mint-room-planner",
+      "description": "Where does the sofa go, and does the wardrobe still open? Tell Claude the size of your living room, bedroom, kitchen, home office or studio, or send a photo. You get two or three layouts as a floor plan to scale and in 3D that you can walk through, with a check of doors, drawers and walkways. Drag the furniture yourself, in centimeters or feet and inches. Interior design ideas by style with real furniture to turn in the chat. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-room-planner",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "room-planner",
+        "interior-design",
+        "furniture-layout",
+        "floor-plan",
+        "living-room",
+        "bedroom",
+        "home-office",
+        "kitchen",
+        "home-decor",
         "3d"
       ]
     },
