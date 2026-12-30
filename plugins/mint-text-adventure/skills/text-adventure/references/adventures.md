@@ -58,9 +58,9 @@ For the game master only. Names in `this type` are objects to show. The scenes a
 **The player** is a technician and lands with the supply ship (`space-cargo-craft`) at Station Kestrel. **It begins:** Nobody answers. In the galley stand twelve cups of coffee, still warm.
 
 1. **The hangar** (`spaceport-hangar`). All twelve suits hang in their places. So nobody has left.
-2. **Pip** (`low-poly-humanoid-robot`) is delighted to see you. He answers every question truthfully, but only what you ask. To "Where are they?" he says: "I have promised not to tell you." **The way around it:** ask where they are *not*, or what he brings them at noon. Hints: he may not tell where they are; he keeps a promise word for word; he tells everything else.
+2. **Bolt** (`low-poly-humanoid-robot`) is delighted to see you. He answers every question truthfully, but only what you ask. To "Where are they?" he says: "I have promised not to tell you." **The way around it:** ask where they are *not*, or what he brings them at noon. Hints: he may not tell where they are; he keeps a promise word for word; he tells everything else.
 3. **The dome** (`geodesic-dome`). Overnight a tree has grown here (`alien-tree`) out of a grey stone (`moon-rock`) that a miner brought along. It hums. Whoever listens longer than a minute sits down and smiles. (Hard, 12, to tear yourself away. A helmet, or singing loudly, makes it easy.)
-4. **The log** (`retro-laptop`). The last entry: *It does not attack. It is afraid, and when it is afraid it sings. We go down to where we cannot hear it. Pip, tell nobody where we are.*
+4. **The log** (`retro-laptop`). The last entry: *It does not attack. It is afraid, and when it is afraid it sings. We go down to where we cannot hear it. Bolt, tell nobody where we are.*
 5. **The lowest deck.** Behind a bolted door the twelve sit in good health with wax in their ears. They do not hear you knock. Light under the door works, or the radio (`military-radio-transceiver`) turned up until the floor trembles.
 
 **The turn:** On the radio there is a second hum, much deeper and closer every hour. The tree is a child. Somebody is coming to fetch it.

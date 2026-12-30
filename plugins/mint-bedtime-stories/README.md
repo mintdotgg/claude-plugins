@@ -11,7 +11,7 @@ In the Claude apps open **Plugins** and search for "bedtime stories". If the plu
 - "Eine Gutenachtgeschichte mit einem Fuchs."
 - "He starts school tomorrow and is a little scared. Is there a story for that?"
 - "Let my daughter make up the story with you."
-- "Tomorrow: Emma (4), the fox Pip and the lantern ..."
+- "Tomorrow: Emma (4), the fox Finn and the lantern ..."
 
 ## How it goes
 

@@ -55,7 +55,7 @@ A new sibling, the first day at school, a move, the dark, a sick pet, a quarrel:
 
 At the end, below the last part, one line for the grown-up to keep:
 
-> **Tomorrow:** Emma (4), the fox Pip and the lantern. Last night they brought the moon rock home. Still open: who lives in the red barn? She likes diggers. Not too windy.
+> **Tomorrow:** Emma (4), the fox Finn and the lantern. Last night they brought the moon rock home. Still open: who lives in the red barn? She likes diggers. Not too windy.
 
 When they paste it into a later chat, begin with "Last night, do you remember ..." and one sentence, and tell the next one.
 
