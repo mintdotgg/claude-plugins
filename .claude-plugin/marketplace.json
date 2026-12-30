@@ -59,6 +59,31 @@
       ]
     },
     {
+      "name": "mint-detective-games",
+      "source": "./plugins/mint-detective-games",
+      "description": "Play a murder mystery, an escape room or a five-minute detective puzzle with Claude. The evidence lies in front of you in 3D: turn the dead man's watch, the laptop or the old telephone and find the clue yourself. 31 short cases, six longer ones, three escape rooms, and a complete murder mystery party for 5 to 10 guests with roles, cards and solution. Alone, as a couple, with children or for a class, in any language. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-detective-games",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "murder-mystery",
+        "escape-room",
+        "detective",
+        "whodunit",
+        "party-game",
+        "riddles",
+        "logic-puzzle",
+        "mystery-game",
+        "family",
+        "3d"
+      ]
+    },
+    {
       "name": "mint-drawing-coach",
       "source": "./plugins/mint-drawing-coach",
       "description": "Learn to draw with something in front of you. Claude shows a lemon, a chair, a fox or a marble head in 3D in the chat. You turn it until you like the view, draw it on paper or a tablet and send a photo of your sketch. You hear what works, the one thing to change first, and how to check it yourself. A 30-day drawing course from outlines and perspective to shading, animals, heads and hands, five-minute sketching exercises, and drawing with children. Free, no account needed.",

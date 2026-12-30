@@ -58,27 +58,15 @@ Special words: `side: "left"` or `"right"` for the long part of a `corner-sofa`,
 
 ## Build and measure
 
-Save this as `build.mjs` beside your `room.js` and fill in its two dots: `PAGE` is the path of this file. `CDN` is jsDelivr's folder of the package `three` in version 0.184.0, that is host, registry and name with version, without a slash at the end; the 3D view is loaded from there. Then let Node.js run it. It writes `room.html` beside itself and says for each layout what the page would say. "bad" does not work: change the layout and run it again. "note" is worth a thought: tell the user.
+The page is the code at the end of this file with your room in it and two addresses filled in. It is long: let a short script of your own do this, and keep the code out of your answer.
 
-```js
-import fs from "node:fs";
-const PAGE = "...", CDN = "...";
-const here = name => new URL(name, import.meta.url), all = fs.readFileSync(PAGE, "utf8"), room = fs.readFileSync(here("room.js"), "utf8");
-const code = all.slice(all.lastIndexOf("\n## The code"));
-let page = code.slice(code.indexOf("```html") + 8, code.lastIndexOf("```"));
-page = page.slice(0, page.indexOf("const ROOM = {")) + room.trim() + "\n\n" + page.slice(page.indexOf("// ---------- 2."));
-page = page.replace("THREE_MODULE", CDN + "/build/three.module.js").replace("THREE_ADDONS", CDN + "/examples/jsm/");
-fs.writeFileSync(here("room.html"), page);
-fs.writeFileSync(here("measure.mjs"), page.slice(page.indexOf("const ROOM = {"), page.indexOf("// ---------- 5.")) + "\nexport { ROOM, LAYOUTS, check, metric };\n");
-const { ROOM, LAYOUTS, check, metric } = await import("./measure.mjs");
-for (const layout of LAYOUTS) {
-  const said = check(metric(ROOM), layout);
-  console.log(layout.name + (said.length ? "" : ": everything fits"));
-  for (const one of said) console.log("  " + one.level + ": " + one.text);
-}
-```
+1. **Take the code:** what stands between the three backticks with `html` under the heading "The code" and the last three backticks of this file.
+2. **Put your room in:** `ROOM` and `LAYOUTS` take the place of the example, that is from `const ROOM = {` up to the line that begins with `// ---------- 2.`
+3. **Fill in where three.js lies:** `THREE_MODULE` becomes its address on jsDelivr, version 0.184.0, file `build/three.module.js`. `THREE_ADDONS` becomes the folder `examples/jsm/` of the same version, with the slash at its end. Only the 3D view needs them.
+4. **Save it** as `room.html`.
+5. **Measure:** from `const ROOM = {` up to the line that begins with `// ---------- 5.` it is plain JavaScript that needs no page. Load that part as a module that also exports `ROOM`, `LAYOUTS`, `check` and `metric`, and print `check(metric(ROOM), layout)` for each layout: a list of `{ level, text }`, in the words that the page would use. An empty list means that everything fits. "bad" does not work: change the layout and measure again. "note" is worth a thought: tell the user.
 
-The script copies the code below as it is. Do not change it.
+Do not change anything else in the code.
 
 ## The code
 
@@ -102,8 +90,8 @@ The script copies the code below as it is. Do not change it.
   aside { display: grid; gap: 14px; align-content: start; } #verdict { font-weight: 650; padding: 10px 12px; border-radius: 10px; background: #e3f1e4; } #verdict[data-level="note"] { background: #fdf0d2; } #verdict[data-level="bad"] { background: #fbdfd9; }
   #say { list-style: none; padding: 0; display: grid; gap: 6px; } #say button { width: 100%; text-align: left; font-size: 14px; border-left: 5px solid #e0a526; } #say [data-level="bad"] button { border-left-color: #cf4a34; }
   #piece { display: grid; gap: 6px; padding: 12px; background: #fff; border: 1px solid #e2dbcf; border-radius: 10px; font-size: 14px; } #piece[hidden] { display: none; } textarea { width: 100%; height: 90px; font: 12px/1.4 ui-monospace, monospace; padding: 8px; border: 1px solid #cfc7b9; border-radius: 8px; } [hidden] { display: none !important; }
-  .grid { stroke: #00000014; stroke-width: 1; } .arc { fill: none; stroke: #8d8579; stroke-width: 1.4; stroke-dasharray: 5 4; } .piece { cursor: grab; touch-action: none; } .piece rect, .piece ellipse { stroke: #00000030; stroke-width: 0.8; } .piece .ring { fill: none; stroke: none; } .piece[data-level="note"] .ring { stroke: #e0a526; stroke-width: 2.4; } .piece[data-level="bad"] .ring { stroke: #cf4a34; stroke-width: 3; } .piece[aria-pressed="true"] .ring { stroke: #1f6feb; stroke-width: 3; }
-  .name { text-anchor: middle; font-family: system-ui, sans-serif; font-weight: 600; fill: #2b2926; paint-order: stroke; stroke: #ffffffd9; stroke-width: 3; pointer-events: none; } .far { text-anchor: middle; font-family: system-ui, sans-serif; font-weight: 600; fill: #2b2926; paint-order: stroke; stroke: #ffffff; stroke-width: 4; pointer-events: none; } .dim { stroke: #6b655c; stroke-width: 1.4; } .way { stroke: #1f6feb; stroke-width: 2; stroke-dasharray: 6 4; pointer-events: none; }
+  .grid { stroke: rgb(0 0 0 / 0.08); stroke-width: 1; } .arc { fill: none; stroke: #8d8579; stroke-width: 1.4; stroke-dasharray: 5 4; } .piece { cursor: grab; touch-action: none; } .piece rect, .piece ellipse { stroke: rgb(0 0 0 / 0.19); stroke-width: 0.8; } .piece .ring { fill: none; stroke: none; } .piece[data-level="note"] .ring { stroke: #e0a526; stroke-width: 2.4; } .piece[data-level="bad"] .ring { stroke: #cf4a34; stroke-width: 3; } .piece[aria-pressed="true"] .ring { stroke: #1f6feb; stroke-width: 3; }
+  .name { text-anchor: middle; font-family: system-ui, sans-serif; font-weight: 600; fill: #2b2926; paint-order: stroke; stroke: rgb(255 255 255 / 0.85); stroke-width: 3; pointer-events: none; } .far { text-anchor: middle; font-family: system-ui, sans-serif; font-weight: 600; fill: #2b2926; paint-order: stroke; stroke: #ffffff; stroke-width: 4; pointer-events: none; } .dim { stroke: #6b655c; stroke-width: 1.4; } .way { stroke: #1f6feb; stroke-width: 2; stroke-dasharray: 6 4; pointer-events: none; }
   @media (max-width: 860px) { main { grid-template-columns: minmax(0, 1fr); padding: 12px; } #space { height: 50vh; } h1 { font-size: 22px; } }
 </style>
 <main>
@@ -223,9 +211,9 @@ const DEEP = 95;   // the seat of a corner sofa; the long part stands out from i
 const hullOf = o => { if (o.type !== "corner-sofa") return [cornersOf(o)]; const [fx, fy] = front(o), [sx, sy] = side(o), s = o.side === "left" ? -1 : 1, part = (a, b, w, d) => cornersOf({ ...o, x: o.x + sx * a + fx * b, y: o.y + sy * a + fy * b, w, d }); return [part(0, (DEEP - o.d) / 2, o.w, DEEP), part(s * (o.w - DEEP) / 2, 0, DEEP, o.d)]; };
 /** Every piece with its middle, size, turn and outline, however it was described. What cannot be right gets a word in fault. */
 function placed(room, layout) {
-  const k = unit(room), walls = wallsOf(room), out = [], find = key => out.find(o => !o.of && (o.name === key || o.id === key || o.type === key));
+  const k = unit(room), walls = wallsOf(room), out = [], named = key => out.find(o => !o.of && (o.name === key || o.id === key || o.type === key));
   layout.items.forEach((raw, i) => {
-    const base = PIECES[raw.type] || PIECES.box, one = { ...raw, index: i, id: raw.id || raw.type + "-" + i, name: raw.name || String(raw.type).replace(/-/g, " ").replace(/^./, c => c.toUpperCase()).replace(/^Tv/, "TV"), w: num(raw.w, k) || base.w, d: num(raw.d, k) || base.d, h: num(raw.h, k) || base.h, color: raw.color || base.color, base, lift: num(raw.lift, k) ?? base.lift ?? 0, fault: PIECES[raw.type] ? "" : 'there is no type "' + raw.type + '", it is drawn as a box' }, gap = raw.gap === undefined ? null : raw.gap * k, key = raw.before || raw.under || raw.on, o = key && find(key), wall = raw.wall && walls.find(w => w.name === raw.wall);
+    const base = PIECES[raw.type] || PIECES.box, one = { ...raw, index: i, id: raw.id || raw.type + "-" + i, name: raw.name || String(raw.type).replace(/-/g, " ").replace(/^./, c => c.toUpperCase()).replace(/^Tv/, "TV"), w: num(raw.w, k) || base.w, d: num(raw.d, k) || base.d, h: num(raw.h, k) || base.h, color: raw.color || base.color, base, lift: num(raw.lift, k) ?? base.lift ?? 0, fault: PIECES[raw.type] ? "" : 'there is no type "' + raw.type + '", it is drawn as a box' }, gap = raw.gap === undefined ? null : raw.gap * k, key = raw.before || raw.under || raw.on, o = key && named(key), wall = raw.wall && walls.find(w => w.name === raw.wall);
     if (typeof raw.faces === "string" && !(raw.faces in LOOK)) one.fault = '"' + raw.faces + '" is no direction. Use down, left, up, right or degrees';
     one.turn = typeof raw.faces === "number" ? raw.faces : LOOK[raw.faces] ?? (o ? o.turn + (raw.before && SIT.includes(raw.type) ? 180 : 0) : 0); one.x = room.width / 2; one.y = room.depth / 2;
     if (wall) { const along = raw.at === undefined ? (wall.length - one.w) / 2 : raw.at * k, off = (gap ?? (["shelf", "mirror", "radiator"].includes(one.type) ? 0 : 3)) + one.d / 2; one.turn = wall.turn; one.x = wall.x + wall.dx * (along + one.w / 2) + wall.nx * off; one.y = wall.y + wall.dy * (along + one.w / 2) + wall.ny * off; }
@@ -387,13 +375,13 @@ async function show(view) {
 
 // ---------- 6. The same pieces in space ----------
 async function openStage(host) {
-  const THREE = await import("three"), { OrbitControls } = await import("three/addons/controls/OrbitControls.js"), { RoundedBoxGeometry } = await import("three/addons/geometries/RoundedBoxGeometry.js"), { RoomEnvironment } = await import("three/addons/environments/RoomEnvironment.js");
+  const THREE = await import("three"), { OrbitControls } = await import("three/addons/controls/OrbitControls.js"), { RoundedBoxGeometry } = await import("three/addons/geometries/RoundedBoxGeometry.js");
   const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }), scene = new THREE.Scene(), W = room.width / 100, D = room.depth / 100, H = room.height / 100, middle = new THREE.Vector3(W / 2, 0.55, D / 2);
   renderer.toneMapping = THREE.NeutralToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; host.replaceChildren(renderer.domElement); scene.background = new THREE.Color("#e9e4da");
-  const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.5; pm.dispose();
+  const fill = new THREE.DirectionalLight("#eef3ff", 0.7); fill.position.set(W / 2 + D, 3.5, D / 2 + W); fill.target.position.copy(middle); scene.add(fill, fill.target);
   const window0 = (room.openings || []).find(o => o.type === "window"), wall0 = window0 && wallNamed(wallsOf(room), window0.wall), sun = new THREE.DirectionalLight("#fff6ea", 1.7), from = wall0 ? [-wall0.nx, -wall0.ny] : [0.4, -0.7];
-  sun.position.set(W / 2 + from[0] * 5 + 1.6, 6.5, D / 2 + from[1] * 5 + 1.2); sun.target.position.copy(middle); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); const far = Math.max(W, D) * 0.8; Object.assign(sun.shadow.camera, { left: -far, right: far, top: far, bottom: -far, near: 0.5, far: 18 }); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02; sun.shadow.radius = 5; scene.add(sun, sun.target, new THREE.HemisphereLight("#ffffff", "#d9d2c8", 0.7));
-  const paint = new Map(), stuff = (color, kind = "") => { const key = color + kind; if (!paint.has(key)) paint.set(key, kind === "glass" ? new THREE.MeshStandardMaterial({ color, transparent: true, opacity: 0.28, roughness: 0.05 }) : kind === "light" ? new THREE.MeshStandardMaterial({ color, emissive: color, emissiveIntensity: 0.75, roughness: 0.9 }) : new THREE.MeshStandardMaterial({ color, roughness: color === METAL ? 0.35 : 0.78, metalness: color === METAL ? 0.7 : 0 })); return paint.get(key); };
+  sun.position.set(W / 2 + from[0] * 5 + 1.6, 6.5, D / 2 + from[1] * 5 + 1.2); sun.target.position.copy(middle); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); const far = Math.max(W, D) * 0.8; Object.assign(sun.shadow.camera, { left: -far, right: far, top: far, bottom: -far, near: 0.5, far: 18 }); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02; sun.shadow.radius = 5; scene.add(sun, sun.target, new THREE.HemisphereLight("#ffffff", "#d9d2c8", 1.7));
+  const paint = new Map(), stuff = (color, kind = "") => { const key = color + kind; if (!paint.has(key)) paint.set(key, kind === "glass" ? new THREE.MeshStandardMaterial({ color, transparent: true, opacity: 0.28, roughness: 0.05 }) : kind === "light" ? new THREE.MeshStandardMaterial({ color, emissive: color, emissiveIntensity: 0.75, roughness: 0.9 }) : new THREE.MeshStandardMaterial({ color, roughness: color === METAL ? 0.35 : 0.78, metalness: color === METAL ? 0.2 : 0 })); return paint.get(key); };
   const mesh = (geometry, material, shadow = true) => { const m = new THREE.Mesh(geometry, material); m.castShadow = shadow; m.receiveShadow = true; return m; };
   // the floor: boards of slightly different tone
   const c = document.createElement("canvas"); c.width = c.height = 512; const pen = c.getContext("2d"); if (room.tiles) { pen.fillStyle = tone(room.floor, -9); pen.fillRect(0, 0, 512, 512); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { pen.fillStyle = tone(room.floor, ((i * 3 + j * 5) % 4) - 1); pen.fillRect(i * 128 + 2, j * 128 + 2, 124, 124); } } else for (let i = 0; i < 8; i++) for (let j = -1; j < 2; j++) { pen.fillStyle = tone(room.floor, ((i * 7 + j * 5) % 5) * 1.6 - 3); pen.fillRect(i * 64, j * 340 + (i % 3) * 110, 63, 339); pen.fillStyle = tone(room.floor, -14); pen.fillRect(i * 64 + 63, 0, 1, 512); pen.fillRect(i * 64, j * 340 + (i % 3) * 110 + 339, 64, 1); }
@@ -412,7 +400,7 @@ async function openStage(host) {
   const corner = () => { let best = 0.72, least = Infinity; for (let i = 0; i < 4; i++) { const a = 0.72 + i * Math.PI / 2, dx = Math.sin(a), dy = Math.cos(a), bad = all.reduce((sum, o) => sum + (o.h > 110 && !LOW(o) && ((o.x / 100 - W / 2) * dx + (o.y / 100 - D / 2) * dy) / Math.hypot(W, D) > 0.12 ? o.h : 0), 0) + (room.openings || []).reduce((sum, o) => { const w = wallNamed(wallsOf(room), o.wall); return sum + (w.nx * dx + w.ny * dy < 0 ? (o.type === "window" ? 90 : 20) : 0); }, 0); if (bad < least - 1) { least = bad; best = a; } } return best; };
   const home = () => { const r = Math.hypot(W, D) * 1.36 * Math.max(1, 1.3 / camera.aspect), a = corner(); camera.position.set(W / 2 + Math.sin(a) * r * 0.8, 0.5 + r * 0.62, D / 2 + Math.cos(a) * r * 0.8); orbit.target.copy(middle); };
   /** A GLB for one piece: a file beside the page, or one put into the page as globalThis.__files[name] (base64). */
-  const glb = async name => { if (!files.has(name)) files.set(name, (async () => { loader ??= new (await import("three/addons/loaders/GLTFLoader.js")).GLTFLoader(); const inside = globalThis.__files?.[name]; return (inside ? await loader.parseAsync(Uint8Array.from(atob(inside), ch => ch.charCodeAt(0)).buffer, "") : await loader.loadAsync(name)).scene; })()); return (await files.get(name)).clone(true); };
+  const glb = async name => { if (!files.has(name)) files.set(name, (async () => { loader ??= new (await import("three/addons/loaders/GLTFLoader.js")).GLTFLoader(); const inside = globalThis.__files?.[name]; return (inside ? await loader.parseAsync(Uint8Array.fromBase64(inside).buffer, "") : await loader.loadAsync(name)).scene; })()); return (await files.get(name)).clone(true); };
   const spot = (x, y) => within(outline, x, y) && apart(outline, x, y) > 22 && all.every(o => LOW(o) || o.hull.every(p => !within(p, x, y) && apart(p, x, y) > 16));
   const api = {
     furnish(list) {
