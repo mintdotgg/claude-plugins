@@ -1,0 +1,17 @@
+# Plugins for Claude by Mint
+
+Games, stories and lessons for the chat, with things that you can turn in 3D. Each plugin works alone, in the Claude apps and in Claude Code, and needs no account, no API key and no payment.
+
+| Plugin | What it does |
+| --- | --- |
+| [Text Adventure & RPG](plugins/mint-text-adventure) | Claude is your game master. The chest, the dragon and the castle stand in the chat in 3D |
+
+**In the Claude apps** open **Plugins** and search for the name. **In Claude Code:**
+
+```
+/plugin install mint-text-adventure --marketplace mintdotgg/claude-plugins
+```
+
+More from us: [a vocabulary trainer, a 3D museum, models for game engines and three.js games](https://github.com/mintdotgg/mint-threejs-skills).
+
+The 3D models are CC0 works by Kenney, Quaternius, Poly Haven and the Smithsonian. The plugins are MIT-licensed. Made by FKR Inc ([Mint](https://mint.gg)). Questions and faults: [issues](https://github.com/mintdotgg/claude-plugins/issues) or hello@mint.gg.

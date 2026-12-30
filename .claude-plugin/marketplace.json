@@ -1,0 +1,37 @@
+{
+  "name": "mint-claude-plugins",
+  "owner": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "metadata": {
+    "description": "Games, stories and lessons for Claude's chat, with things that you can turn in 3D. By Mint."
+  },
+  "plugins": [
+    {
+      "name": "mint-text-adventure",
+      "source": "./plugins/mint-text-adventure",
+      "description": "Play a text adventure or a role-playing game with Claude as your game master. When you open the treasure chest, meet the dragon or reach the castle, it stands before you in 3D and you can turn it. A dungeon, pirates, a haunted graveyard, a space station, an escape room or dinosaurs: alone, with friends or with your children, with dice, hit points, inventory, real choices, and a few lines that save your game for tomorrow. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-text-adventure",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "text-adventure",
+        "rpg",
+        "role-playing-game",
+        "game-master",
+        "dungeon",
+        "escape-room",
+        "tabletop",
+        "interactive-fiction",
+        "story",
+        "3d"
+      ]
+    }
+  ]
+}

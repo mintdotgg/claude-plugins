@@ -1,0 +1,19 @@
+{
+  "name": "mint-text-adventure",
+  "displayName": "Text Adventure & RPG: Dungeon Game Master in 3D by Mint",
+  "version": "1.0.0",
+  "description": "Play a text adventure or a role-playing game with Claude as your game master. When you open the treasure chest, meet the dragon or reach the castle, it stands before you in 3D and you can turn it. A dungeon, pirates, a haunted graveyard, a space station, an escape room or dinosaurs: alone, with friends or with your children, with dice, hit points, inventory, real choices, and a few lines that save your game for tomorrow. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-text-adventure",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": ["text-adventure", "rpg", "role-playing-game", "game-master", "dungeon", "escape-room", "tabletop", "interactive-fiction", "story", "3d"],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-text-adventure#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {"life_area": "games", "object_acted_on": ["problems-puzzles"]}
+}
