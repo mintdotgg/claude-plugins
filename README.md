@@ -5,6 +5,7 @@ Games, stories, lessons and a room planner for the chat, with things that you ca
 | Plugin | What it does |
 | --- | --- |
 | [Murder Mystery & Escape Room](plugins/mint-detective-games) | Inspect 3D clues in a five-minute case, solve an escape room or host a mystery dinner for 5 to 10 guests |
+| [Party Games](plugins/mint-party-games) | Claude is the host: charades, bluffing, trivia and treasure hunts, with the things to act out, draw or guess in 3D |
 | [Text Adventure & RPG](plugins/mint-text-adventure) | Claude is your game master. The chest, the dragon and the castle stand in the chat in 3D |
 | [Bedtime Stories for Kids](plugins/mint-bedtime-stories) | Your child is the hero, and the fox or the little tractor of the story can be turned in the chat |
 | [Learn to Draw](plugins/mint-drawing-coach) | An exercise with an object that you turn until the view is right, then an honest look at your drawing |

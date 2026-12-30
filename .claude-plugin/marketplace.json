@@ -157,6 +157,31 @@
         "story",
         "3d"
       ]
+    },
+    {
+      "name": "mint-party-games",
+      "source": "./plugins/mint-party-games",
+      "description": "Party games with Claude as the host. The phone goes around: act out the object on the screen, describe it without the forbidden words, draw it blind, or invent the story behind it. Charades, trivia, would you rather, icebreakers and team games for 2 to 30 people, treasure hunts and scavenger hunts with every clue written, birthday parties by age with a timetable, and a program for New Year's Eve up to midnight. For kids, families, friends and teams, in any language. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-party-games",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "party-games",
+        "charades",
+        "trivia",
+        "quiz",
+        "treasure-hunt",
+        "scavenger-hunt",
+        "birthday-party",
+        "icebreakers",
+        "game-night",
+        "new-years-eve"
+      ]
     }
   ]
 }

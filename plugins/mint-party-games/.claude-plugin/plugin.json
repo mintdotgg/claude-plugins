@@ -1,0 +1,35 @@
+{
+  "name": "mint-party-games",
+  "displayName": "Party Games: Charades, Trivia, Treasure Hunts & Birthday Ideas by Mint",
+  "version": "1.0.0",
+  "description": "Party games with Claude as the host. The phone goes around: act out the object on the screen, describe it without the forbidden words, draw it blind, or invent the story behind it. Charades, trivia, would you rather, icebreakers and team games for 2 to 30 people, treasure hunts and scavenger hunts with every clue written, birthday parties by age with a timetable, and a program for New Year's Eve up to midnight. For kids, families, friends and teams, in any language. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-party-games",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "party-games",
+    "charades",
+    "trivia",
+    "quiz",
+    "treasure-hunt",
+    "scavenger-hunt",
+    "birthday-party",
+    "icebreakers",
+    "game-night",
+    "new-years-eve"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-party-games#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "games",
+    "object_acted_on": [
+      "problems-puzzles"
+    ]
+  }
+}
