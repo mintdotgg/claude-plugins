@@ -34,7 +34,7 @@ The objects are CC0 models by Kenney, Poly Haven, Quaternius and the Smithsonian
 ## Good to know
 
 - The solutions stand in the files of the skill. Do not read them if you want to play.
-- Claude doesn't remember a chat once it's over. It gives you a save line; paste it next time.
+- Don't count on Claude having this chat next time. It gives you a save line; paste it next time.
 - The objects stand still, and the viewer shows their plain name. After about ten objects in one chat an older one may go blank. The case goes on.
 - No blood and no real crimes. With children nobody dies.
 

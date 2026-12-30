@@ -61,7 +61,7 @@ Objects for cases of your own: the name for `show_free_3d_model`, what it is, an
 
 ## Outside
 
-- `mausoleum` **turn:** open on all four sides, nothing between the pillars · `cast-iron-street-lamp` · `wooden-graveyard-coffin`
+- `mausoleum` **turn:** solid walls between the pillars, no door on any side · `cast-iron-street-lamp` · `wooden-graveyard-coffin`
 - `medieval-bell-tower` one door · `castle-door` two small barred windows, one half a little open · `medieval-barracks` one door, no window
 - `medieval-fantasy-inn` **turn:** a second door at the back, the same as in front · `medieval-gold-mine` gray stone in the cart
 - `survival-camping-tent` open at one end only, two patches on each side · `shipwreck` **turn:** a hole near the bow on one side, an open hatch in the deck
@@ -71,7 +71,7 @@ Objects for cases of your own: the name for `show_free_3d_model`, what it is, an
 
 One face for a whole evening is enough; most suspects live better in words.
 
-- `low-poly-businessman-character` black suit, tie · `low-poly-hoodie-character` purple hoodie, shorts · `low-poly-beach-character` flip-flops
+- `low-poly-businessman-character` black jacket, white trousers, tie · `low-poly-hoodie-character` purple hoodie, shorts · `low-poly-beach-character` flip-flops
 - `punk-rocker-woman` purple mohawk, torn trousers · `punk-rocker-man` red mohawk, black vest · `low-poly-swat-officer` helmet, no face to be seen
 - `graveyard-keeper-character` mustache, brown hat, green overalls · `arcade-employee-character` orange hair, purple vest
 - `low-poly-medieval-king`, `low-poly-farmer-character`, `low-poly-knight-character` helmet shut, no weapon · `low-poly-vampire-character` a red cape

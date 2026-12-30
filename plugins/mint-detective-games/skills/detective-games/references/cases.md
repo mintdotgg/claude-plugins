@@ -10,7 +10,7 @@ Contents: 1 Nine minutes past one (murder, clocks, 40 min) · 2 Everzbodz knows 
 
 A murder in a house full of stopped clocks. From 12 years.
 
-**Opening.** Snow. Aurel Winter, 71, collector of clocks, lies at the foot of the tallest of them. Odile, who keeps his house, found him at eight this morning. The watch in his waistcoat stopped at nine minutes past one. "Then that is when it happened," says the constable and closes his notebook. "Somebody has to wake the nephew. He is still asleep at the inn and knows nothing." Outside, one single line of footprints leads through the snow to the door and back.
+**Opening.** Snow. Aurel Winter, 71, collector of clocks, lies at the foot of the tallest of them. Odile, who keeps his house, found him at eight this morning. The watch in his waistcoat stopped at nine minutes past one. "Then that is when it happened," says the constable and closes his notebook. "Somebody has to wake the nephew. He is still asleep at the inn and knows nothing." When the constable came, one single line of footprints led through the snow to the door and back.
 
 **Truth.** The nephew, Felix. At supper he heard that the clocks will go to the museum and not to him, and he has debts. At 10:37 in the evening he pushed the old man, who fell with his head against the tall clock. The blow stopped it. Felix knew that from eleven on he would sit at the inn. So he needed a later hour. His uncle's watch was of no use for that, it had not run for years, and the whole house knew it. So he set his own to nine past one, stopped it, put it into the pocket and took the old one away. His mistake: he thought that the tall clock had stood still for years, like all the others in the room. It was the only one that ran.
 
@@ -58,7 +58,7 @@ Blackmail in a small publishing house, 1994. Nobody dies. From 12 years.
 1. `retro-laptop`. **turn, from above, and look closely:** in the upper row Z stands between T and U, where an English keyboard has the Y. The Y is far down on the left, beside the X. To the right of the L come Ö and Ä, where the semicolon and the apostrophe would be. Whoever types blind, and English, writes exactly this letter. The computer has kept it, too: saved on Monday, 9:38 in the evening.
 2. The camera over the entrance, `wall-cctv-camera`. **turn, from below:** a socket for a cable, and no cable. It has never seen anything. So somebody can have come back.
 3. Beside the printer, `plastic-thermos`, green with a cream cup. **turn, from above:** TRESHO on the lid.
-4. `wooden-filing-cabinet`, where the staff papers are, too. **look closely:** of the six drawers the upper right one stands a little open. In it Tom's application, four years old, he has forgotten it himself: "1988 to 1991 court typist, 95 words a minute."
+4. `wooden-filing-cabinet`, where the staff papers are, too. **look closely:** of the six drawers the upper right one stands a little open. In it Tom's application, three years old, he has forgotten it himself: "1988 to 1991 court typist, 95 words a minute."
 
 **A right accusation:** Tom; the letter was typed blind by somebody used to an English keyboard; he can type and denies it. The flask puts him beside the printer between eight and ten to ten.
 **If they accuse somebody else:** Jutta knows her own keys. Colin looks at every letter, he would have seen the Z. At 9:38 Priya sat beside the victim in the theater.
