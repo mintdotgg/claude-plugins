@@ -1,0 +1,19 @@
+{
+  "name": "mint-drawing-coach",
+  "displayName": "Learn to Draw: Drawing Practice from 3D Objects by Mint",
+  "version": "1.0.0",
+  "description": "Learn to draw with something in front of you. Claude shows a lemon, a chair, a fox or a marble head in 3D in the chat. You turn it until you like the view, draw it on paper or a tablet and send a photo of your sketch. You hear what works, the one thing to change first, and how to check it yourself. A 30-day drawing course from outlines and perspective to shading, animals, heads and hands, five-minute sketching exercises, and drawing with children. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-drawing-coach",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": ["drawing", "learn-to-draw", "sketching", "art", "drawing-exercises", "perspective", "still-life", "education", "kids", "3d"],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-drawing-coach#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {"life_area": "arts-crafts", "subject": "the-arts", "object_acted_on": ["courses-lessons"]}
+}

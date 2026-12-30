@@ -6,6 +6,7 @@ Games, stories and lessons for the chat, with things that you can turn in 3D. Ea
 | --- | --- |
 | [Text Adventure & RPG](plugins/mint-text-adventure) | Claude is your game master. The chest, the dragon and the castle stand in the chat in 3D |
 | [Bedtime Stories for Kids](plugins/mint-bedtime-stories) | Your child is the hero, and the fox or the little tractor of the story can be turned in the chat |
+| [Learn to Draw](plugins/mint-drawing-coach) | An exercise with an object that you turn until the view is right, then an honest look at your drawing |
 
 **In the Claude apps** open **Plugins** and search for the name. **In Claude Code:**
 
