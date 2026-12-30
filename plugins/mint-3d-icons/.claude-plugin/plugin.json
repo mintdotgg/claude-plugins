@@ -1,0 +1,19 @@
+{
+  "name": "mint-3d-icons",
+  "displayName": "3D Icons & Clip Art: Free PNG Pictures by Mint",
+  "version": "1.0.0",
+  "description": "2,000 free 3D icons and clip art pictures with a transparent background for websites, apps, slides, worksheets, flash cards, invitations and games: business, chat and emoji icons, food, animals, people, furniture, cars, buildings, nature, space and holidays. Claude finds the right ones, keeps one style, puts them into your page or presentation as PNG or WebP and replaces emojis and gray placeholder boxes. CC0: free for commercial use, no credit, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-3d-icons",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": ["3d-icons", "clip-art", "clipart", "transparent-png", "illustrations", "icons", "images", "slides", "worksheets", "cc0"],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-3d-icons#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {"object_acted_on": ["designs-media", "websites", "files-documents"], "work_department": "design"}
+}

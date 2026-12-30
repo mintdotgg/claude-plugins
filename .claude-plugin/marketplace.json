@@ -9,6 +9,31 @@
   },
   "plugins": [
     {
+      "name": "mint-3d-icons",
+      "source": "./plugins/mint-3d-icons",
+      "description": "2,000 free 3D icons and clip art pictures with a transparent background for websites, apps, slides, worksheets, flash cards, invitations and games: business, chat and emoji icons, food, animals, people, furniture, cars, buildings, nature, space and holidays. Claude finds the right ones, keeps one style, puts them into your page or presentation as PNG or WebP and replaces emojis and gray placeholder boxes. CC0: free for commercial use, no credit, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-3d-icons",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "3d-icons",
+        "clip-art",
+        "clipart",
+        "transparent-png",
+        "illustrations",
+        "icons",
+        "images",
+        "slides",
+        "worksheets",
+        "cc0"
+      ]
+    },
+    {
       "name": "mint-bedtime-stories",
       "source": "./plugins/mint-bedtime-stories",
       "description": "Bedtime stories in which your child is the hero. Tell Claude who is listening and what they like today, and it makes up a good night story with you, in any language, for ages 2 to 10. The fox, the lantern or the little boat of the story stands in the chat in 3D, and your child can turn it. Short or long, with small questions and a calm end, and one line that lets the story go on tomorrow night. For parents and grandparents. Free, no account needed.",

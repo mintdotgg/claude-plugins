@@ -1,0 +1,1445 @@
+# 1,363 pictures by theme
+
+One picture a line: its name, as SKILL.md needs it for the file, then other words for the same thing. Search for all your words in one go, `coffee|mug|cup`, as whole words, and do not read the file whole. The connector knows about 690 things that are not in this list.
+
+## Clay icons (96): soft and rounded, one look, not to be mixed with the low-poly things below
+
+### Business and money
+
+- clay-growth-chart: graph statistics analytics sales increase report revenue
+- clay-coin-stack: money savings price
+- clay-wallet: payment money
+- clay-pie-chart: statistics share budget occupancy capacity
+- clay-bank: finance
+- clay-piggy-bank: savings
+- clay-payment-card: credit card debit
+- clay-cash-bundle: dollars banknotes
+- clay-discount-tag: sale offer percent price
+- clay-business-target: goal aim strategy marketing
+- clay-bank-safe: vault security
+- clay-storefront: shop store market restaurant business opening
+
+### Office and school
+
+- clay-briefcase: job work career portfolio
+- clay-pencil: write edit draw
+- clay-book: read library manual
+- clay-calendar: date event schedule booking reservation appointment deadline
+- clay-graduation-cap: education course degree university
+- clay-paint-palette: art design color
+- clay-calculator: math budget tax
+- clay-scissors: cut craft coupon
+- clay-desk-lamp: light study idea
+- clay-school-backpack: school bag
+- clay-trophy: award winner prize success
+- clay-triangle-ruler: geometry measure
+
+### Emoji faces
+
+- clay-smiling-face: happy customer guest welcome
+- clay-winking-face: joke
+- clay-heart-eyes: in love
+- clay-laughing-face: funny joy
+- clay-sunglasses-face: cool
+- clay-blushing-face: shy
+- clay-surprised-face: wow shocked
+- clay-blowing-a-kiss: love
+- clay-crying-face: sad
+- clay-angry-face: mad
+- clay-dizzy-face: confused sick
+- clay-sleepy-face: tired night
+
+### Communication
+
+- clay-chat-bubble: message comment feedback question
+- clay-love-letter: envelope email mail invitation
+- clay-red-heart: love like favorite health
+- clay-notification-bell: alert reminder subscribe no-show
+- clay-megaphone: announcement marketing news
+- clay-thumbs-up: like approval review recommend deal
+- clay-paper-plane: send message newsletter launch start
+- clay-at-sign: email contact
+- clay-conversation: chat support testimonial guests customers team
+- clay-mailbox: post mail newsletter
+- clay-reply-arrow: back answer return
+- clay-share: network connect link invite
+
+### Technology and media
+
+- clay-camera: photo picture gallery
+- clay-play-video: film clip tutorial
+- clay-music-notes: song audio
+- clay-microphone: podcast voice record
+- clay-headphones: audio music support
+- clay-charging-phone: mobile app battery energy
+- clay-code-laptop: developer software programming website
+- clay-game-controller: gaming
+- clay-speaker: sound music
+- clay-wifi: internet signal
+- clay-video-camera: film recording meeting
+- clay-computer-mouse: click
+
+### Navigation and tools
+
+- clay-home: house start real estate
+- clay-search: magnifying glass find
+- clay-location-pin: map address place
+- clay-padlock: lock security privacy password
+- clay-check-mark: done yes ok success checklist task
+- clay-settings: gear options rules preferences
+- clay-web-globe: internet world language international
+- clay-cloud-download: backup storage
+- clay-bookmark: save
+- clay-verified-shield: security protection trust insurance guarantee safe
+- clay-clock: time hours fast waiting opening
+- clay-folder: files documents archive project
+
+### Food and drinks
+
+- clay-egg-skillet: breakfast fried egg pan
+- clay-cheeseburger: hamburger fast food
+- clay-noodle-bowl: ramen soup lunch
+- clay-bubble-tea: boba drink
+- clay-strawberry: fruit
+- clay-watermelon-slice: fruit summer
+- clay-pepperoni-pizza: slice
+- clay-pink-donut: doughnut
+- clay-cupcake: birthday cake bakery
+- clay-ice-cream-cone: dessert
+- clay-coffee-cup: mug tea cafe hot drink
+- clay-taco: mexican
+
+### Travel and outdoors
+
+- clay-rolling-suitcase: luggage trip vacation
+- clay-passenger-plane: airplane flight
+- clay-bright-sun: weather summer day
+- clay-tropical-palm: beach island vacation
+- clay-hiking-backpack: rucksack
+- clay-mountain-peaks: nature adventure
+- clay-camping-tent: camp
+- clay-campfire: fire
+- clay-sailboat: boat sea
+- clay-hot-air-balloon: adventure
+- clay-beach-umbrella: summer vacation
+- clay-binoculars: explore watch
+
+## Low-poly: 1,267 things by theme
+
+The letter is the family of colors: [K] bright toy colors (748), [Q] darker, more natural colors (374), [L] soft cartoon (145). Keep to one of them.
+
+### Food and drinks (256)
+
+- apple [K]
+- apple-2 [Q]
+- avocado-2 [Q]
+- avocado-half [K]
+- bacon [K]
+- bag-of-fries [Q]: chips french fries
+- banana [K]
+- banana-2 [Q]
+- bar-of-chocolate [Q]
+- beet [K]: beetroot
+- bell-pepper [K]: paprika
+- big-burger [Q]: hamburger
+- birthday-cake [K]: candles party
+- bottle-of-ketchup [Q]
+- bottle-of-mustard [Q]
+- bottle-of-red-wine [K]
+- bottle-of-white-wine [K]
+- bowl [K]
+- bowl-of-broth [K]: soup
+- bowl-of-cereal [K]: breakfast milk
+- bowl-of-salad [K]
+- bowl-of-soup [K]
+- bowl-of-stew [L]: restaurant
+- bread-slice [Q]: toast
+- broccoli [K]
+- broccoli-2 [Q]
+- brown-egg [Q]
+- brown-glass-bottle [Q]: beer
+- burger [K]: hamburger fast food
+- burger-bun [L]
+- burger-on-a-plate [L]: restaurant
+- cabbage [K]
+- cake [K]
+- candy-bar [K]: sweets
+- candy-bar-in-a-wrapper [K]: sweets
+- carrot [K]
+- carrot-2 [Q]
+- cauliflower [K]
+- celery-stick [K]
+- cheeseburger [K]: burger fast food
+- cheeseburger-2 [Q]
+- cherries [K]: cherry
+- chicken-leg [Q]: drumstick
+- chili-pepper [K]
+- chocolate-bar [K]
+- chocolate-donut [K]: doughnut
+- chocolate-glazed-donut [Q]: doughnut
+- chocolate-ice-pop [Q]: popsicle
+- chocolate-popsicle [K]: ice lolly
+- chopsticks [K]
+- chopsticks-2 [Q]
+- cleaver [K]: chopping knife
+- coconut [K]
+- coconut-2 [Q]
+- cookie [K]: biscuit
+- cooking-pot [K]
+- cooking-spoon [K]: ladle
+- corn-dog-2 [Q]
+- corn-on-the-cob [K]: maize
+- crate-of-buns [L]: bakery
+- crate-of-carrots-2 [L]: vegetables market
+- crate-of-cheese [L]
+- crate-of-lettuce [L]: vegetables market
+- crate-of-onions [L]: vegetables market
+- crate-of-potatoes [L]: vegetables market
+- crate-of-tomatoes [L]: vegetables market
+- crispy-bacon [Q]
+- croissant-2 [Q]
+- crushed-soda-can [K]: litter
+- cup [K]
+- cup-of-coffee [K]: drink
+- cup-of-soda-with-a-straw [K]: soft drink
+- cup-of-tea [K]
+- cupcake [K]
+- cupcake-2 [Q]
+- cut-wheel-of-cheese [K]
+- cutting-board [K]
+- dim-sum [K]: dumpling
+- dinner-plate-with-food [K]: meal
+- dirty-plate [L]: dishes
+- dish-rack-with-plates [L]
+- donut [K]: doughnut
+- donut-with-sprinkles [K]: doughnut
+- double-burger [K]: hamburger
+- double-cheeseburger [K]: burger
+- drinking-glass [K]: water
+- egg-sushi [K]: tamago
+- eggplant [K]: aubergine
+- eggplant-2 [Q]: aubergine
+- empty-ice-cream-cone [K]: wafer
+- extractor-hood [L]: kitchen
+- fish [Q]
+- fish-bones [K]: skeleton
+- fork [K]: cutlery
+- frappe [K]: iced coffee
+- french-fries [K]: chips fast food
+- fridge-with-magnets [L]: refrigerator
+- fried-egg [K]: breakfast
+- frying-pan [K]: skillet
+- frying-pan-2 [Q]: skillet
+- glass-of-soda [K]
+- glazed-donut [Q]: doughnut
+- grapes [K]
+- green-apple [Q]
+- green-bell-pepper [Q]
+- green-glass-bottle [Q]: wine
+- grey-frying-pan [L]: skillet
+- grilled-sausage [Q]
+- grilled-steak [K]: meat
+- half-a-boiled-egg [K]
+- half-a-coconut [K]
+- half-a-lemon [K]
+- half-a-mushroom [K]
+- half-a-pear [K]
+- half-an-apple [K]
+- half-an-onion [K]
+- ham-on-the-bone [K]: meat
+- hamburger [Q]: burger fast food
+- head-of-lettuce [Q]: salad
+- honey-jar [K]
+- hot-dog [K]
+- hot-dog-with-mustard [Q]
+- ice-cream [K]
+- ice-cream-cone-with-one-scoop [Q]
+- ice-cream-in-a-wafer-cup [Q]: dessert vanilla sprinkles
+- ice-cream-scoop-with-chocolate-ice [K]
+- ice-cream-sundae [K]
+- jar-of-peanut-butter [Q]
+- ketchup-bottle [K]
+- kitchen-knife [K]
+- knife-block [K]
+- large-jar [L]
+- leek [K]
+- lettuce-leaf [Q]: salad
+- loaf-of-bread [K]
+- loaf-of-white-bread [Q]
+- lollipop [K]: candy sweets
+- low-poly-avocado [K]
+- low-poly-croissant [K]
+- low-poly-lemon [K]
+- maki-with-roe [K]: sushi
+- mashed-potatoes [L]
+- meat-fork [K]
+- meat-skewer [K]: kebab barbecue
+- menu [L]: restaurant
+- milk-carton [K]: juice
+- mince-pie [K]
+- muffin [K]
+- mug [K]: coffee
+- mushroom [K]
+- mustard-bottle [K]
+- nigiri-sushi [Q]
+- octopus-nigiri [Q]: sushi
+- oil-bottle [K]: olive oil cooking oil
+- onion [K]
+- onion-rings [L]
+- open-coconut [Q]
+- open-mussel [K]: shellfish seafood
+- open-tin-can [K]
+- orange [K]
+- orange-2 [Q]
+- pan-of-stew [K]
+- pancakes [K]
+- paper-bag [K]: lunch bag takeaway
+- paper-cup-with-a-straw [Q]: soda soft drink
+- paper-towel-roll [L]: kitchen roll
+- peanut-butter-jar [K]
+- pear [K]
+- pepper-mill [K]: grinder
+- pepper-shaker [K]
+- pie [K]
+- piece-of-cheese [L]
+- pineapple [K]
+- pink-donut [Q]: doughnut
+- pizza [K]
+- pizza-box [K]
+- plate [K]
+- plate-of-sauerkraut [K]
+- popsicle [K]: ice lolly
+- pot-of-soup [Q]
+- pot-of-stew [K]
+- pot-with-stew [L]: cooking
+- potato [L]
+- pudding [K]
+- pumpkin [K]
+- pumpkin-2 [Q]
+- radish [K]
+- rainbow-ice-pop [Q]: popsicle
+- raw-bacon [K]
+- raw-fish [K]: seafood
+- raw-steak [K]: meat
+- raw-steak-on-the-bone [L]: meat
+- red-bell-pepper [Q]
+- restaurant-oven [L]
+- restaurant-sink-with-dishes [L]
+- restaurant-stove [L]: cooker
+- restaurant-table-set-for-dinner [L]
+- ribs [K]: barbecue meat
+- rice-ball [K]: onigiri
+- roast-turkey [K]: thanksgiving
+- rolling-pin [K]: baking
+- round-cutting-board [K]
+- round-loaf-of-bread [K]
+- salmon-maki [K]: sushi
+- salmon-sashimi [Q]: sushi
+- salmon-sushi [K]: nigiri
+- salt-shaker [K]
+- sandwich [K]
+- sandwich-cookie [K]: biscuit chocolate cream
+- saucepan [K]: cooking
+- sausage [K]: meat
+- sausage-2 [K]
+- slice-of-bell-pepper [K]
+- slice-of-bread [K]: toast
+- slice-of-pizza [Q]
+- slice-of-tomato [K]
+- slices-of-cheese [Q]
+- small-juice-carton [K]: milk
+- small-tin-can [K]: tuna
+- soda-bottle [K]
+- soda-can [K]
+- soft-ice-cream [Q]: soft serve cone
+- soy-sauce [Q]
+- spatula [K]
+- spoon [K]: cutlery
+- squeeze-bottle-of-ketchup [L]
+- squeeze-bottle-of-mustard [L]
+- stack-of-pancakes [Q]: breakfast
+- steak [Q]: meat
+- steak-dinner [L]: meal restaurant
+- strawberry [K]
+- strawberry-ice-pop [Q]: popsicle
+- submarine-sandwich [K]
+- sunny-side-up-egg [Q]: fried breakfast
+- sushi-roll [Q]: maki
+- table-knife [K]: cutlery
+- tajine [K]: moroccan pot
+- takeaway-box-with-food [K]: takeout
+- takeaway-noodle-box [K]: chinese food takeout
+- tin-can [K]: food can
+- tomato [K]
+- tomato-2 [Q]
+- tomato-slice [Q]
+- turnip [Q]
+- vegetable-maki [K]: sushi
+- vegetable-skewer [K]: kebab
+- waffle [K]
+- waffle-2 [Q]
+- watermelon [K]
+- wheel-of-cheese [K]
+- whisk [K]: baking
+- white-egg [Q]
+- whole-pizza [Q]
+- wooden-barrel [K]: keg
+- wooden-cutting-board [L]
+- wrapped-chocolate-bar [K]
+
+### Home and furniture (148)
+
+- armchair [K]
+- armchair-with-a-pillow [L]
+- bar-stool [K]
+- bathroom-cabinet [K]
+- bathroom-mirror [K]
+- bathroom-sink [K]: washbasin
+- bathtub [K]: bath
+- bench [K]
+- bench-with-a-cushion [K]
+- blender [K]: mixer
+- book [L]: reading
+- bookcase [K]: bookshelf
+- books [K]: book stack
+- bookshelf-with-books [Q]: bookcase
+- brown-wooden-door [Q]: entrance
+- bunk-bed [K]
+- cabinet-with-decorations [L]
+- cactus-in-a-pot [Q]: houseplant
+- cardboard-box [K]: package parcel
+- ceiling-fan [K]
+- ceiling-lamp [K]
+- chair [K]
+- chair-with-a-cushion [K]
+- chandelier [Q]
+- chest-of-drawers [Q]: dresser
+- coat-stand [K]: coat rack
+- coffee-machine [K]: coffee maker
+- coffee-table [K]
+- computer-keyboard [K]
+- computer-monitor [K]: screen
+- computer-mouse [K]
+- corner-desk [K]
+- corner-sofa [K]: couch
+- couch-with-pillows [L]: sofa
+- cozy-double-bed [L]
+- cozy-floor-lamp [L]
+- cozy-single-bed [L]
+- cozy-table-lamp [L]
+- curtains [Q]: window
+- cushion [L]: pillow
+- desk [K]
+- desk-lamp [Q]
+- dining-chair [Q]
+- double-bed [K]
+- double-door [Q]
+- fireplace [Q]
+- flat-screen-tv [K]: television
+- floor-lamp [K]
+- fridge [K]: refrigerator
+- glass-coffee-table [K]
+- glass-table [K]
+- green-trash-bin [Q]: recycling
+- houseplant [Q]: potted plant
+- king-size-bed [Q]
+- kitchen-base-cabinet [Q]
+- kitchen-cabinet [K]
+- kitchen-chair [L]
+- kitchen-drawers [K]
+- kitchen-sink [K]
+- kitchen-sink-cabinet [Q]
+- kitchen-wall-cabinet [K]
+- l-shaped-couch [Q]: corner sofa
+- laptop [K]: computer notebook
+- large-couch [Q]: sofa
+- large-round-table [Q]
+- large-shelf [Q]
+- large-window [Q]
+- leafy-houseplant [Q]: potted plant
+- long-sofa [K]: couch
+- low-dresser [Q]: chest of drawers
+- low-poly-electric-stove [K]: oven cooker
+- low-table [L]: coffee table
+- microwave [K]
+- modern-chair [Q]
+- monstera-plant [Q]: houseplant
+- mounted-bear-head [K]: hunting trophy wall
+- nightstand [K]: bedside table
+- nightstand-with-a-drawer [Q]: bedside table
+- office-chair [K]: desk chair
+- open-bookcase [K]: bookshelf
+- open-cardboard-box [K]: package moving
+- ottoman [K]: footstool
+- oval-rug [L]: carpet
+- oven [Q]: stove cooker
+- pendant-lamp [Q]: ceiling light
+- photo-frame [L]: picture
+- picture-frame [L]: photo wall art
+- pillow [K]
+- potted-cactus [L]: houseplant
+- potted-plant [K]: houseplant
+- radio [K]
+- recliner [K]: armchair
+- round-rug [K]: carpet
+- round-table [K]
+- round-window [Q]
+- rounded-chair [K]
+- row-of-books [L]
+- rug [K]: carpet
+- shelf-with-books-and-plants [L]
+- shower [K]
+- shower-cabin [Q]
+- side-table [K]
+- side-table-with-drawers [K]: dresser
+- single-bed [K]
+- single-bed-with-a-blanket [Q]
+- small-fridge [K]: refrigerator
+- small-green-plant-in-a-pot [K]: houseplant
+- small-potted-cactus [L]: houseplant
+- small-potted-plant [K]: houseplant
+- small-round-table [Q]
+- small-speaker [K]: music
+- small-succulent [K]: houseplant
+- small-wastebasket [Q]: bin
+- sofa [K]: couch
+- soft-armchair [L]
+- soft-couch [L]: sofa
+- speaker [K]: music
+- square-floor-lamp [K]
+- square-table-lamp [K]
+- stack-of-toilet-paper [Q]
+- stacked-washer-and-dryer [K]: laundry
+- standing-lamp [Q]: floor lamp
+- stove [K]: oven cooker
+- table [K]
+- table-lamp [K]
+- table-with-a-tablecloth [K]
+- tall-houseplant [Q]: potted plant
+- toilet [K]
+- toilet-paper-roll [Q]
+- towel-on-a-rail [Q]
+- trash-can [K]: bin garbage
+- tumble-dryer [K]: laundry
+- tv-stand [K]
+- two-seat-couch [Q]: sofa loveseat
+- upholstered-armchair [Q]
+- vintage-tv [K]: television retro
+- wall-mirror [Q]
+- washing-machine [K]: laundry
+- white-bathtub [Q]: bath
+- white-door [Q]: entrance wooden
+- white-fridge [Q]: refrigerator
+- white-toilet [Q]
+- white-washbasin [Q]: bathroom sink
+- white-washing-machine [Q]: laundry
+- window [Q]
+- wooden-bunk-bed [Q]
+- wooden-chair [Q]
+- wooden-table [L]
+
+### Shop, arcade and play (40)
+
+- air-hockey-table [K]
+- arcade-machine [K]: video game retro
+- basket-of-apples [K]: fruit market
+- blue-golf-ball [K]
+- boy-with-a-cap [K]: gamer child kid
+- bread-shelf [K]: bakery shop
+- cash-register [K]
+- chest-freezer [K]: supermarket
+- claw-machine [K]: crane game
+- clothing-rack [K]: clothes shop
+- dance-machine [K]: arcade
+- flower-display [K]: florist shop
+- golf-club [K]: minigolf putter
+- golf-flag [K]: hole
+- green-golf-ball [K]
+- gumball-machine [K]: capsule toy
+- kick-scooter [K]
+- low-poly-hand-truck [K]: dolly
+- mannequin [K]: clothes shop
+- minigolf-castle [K]
+- minigolf-windmill [K]
+- park-bench [K]
+- pinball-machine [K]: arcade
+- prize-shelf-with-toys [K]
+- red-golf-ball [K]
+- red-golf-club [K]: minigolf putter
+- self-checkout [K]: supermarket
+- shelf-with-boxes [K]: supermarket
+- shelf-with-cans [K]: supermarket
+- shop-assistant [K]: seller waitress apron
+- shopping-cart [K]: trolley supermarket
+- skateboard [K]
+- skater-boy [K]: person
+- skater-girl [K]: person
+- slot-machine [K]: casino
+- supermarket-freezers [K]: fridge
+- table-with-folded-clothes [K]: shop
+- ticket-machine [K]
+- vending-machine [K]: snacks drinks
+- wooden-pallet [K]
+
+### Animals (39)
+
+- blue-fish [Q]
+- blue-whale [Q]: sea
+- cat [Q]
+- colorful-fish [Q]: sea
+- cow [Q]
+- cube-bunny [K]: rabbit
+- cube-cat [K]
+- cube-caterpillar [K]
+- cube-chick [K]: chicken
+- cube-cow [K]
+- cube-dog [K]
+- cube-elephant [K]
+- cube-fish [K]
+- cube-giraffe [K]
+- cube-lion [K]
+- cube-monkey [K]
+- cube-parrot [K]: bird
+- cube-pig [K]
+- cube-tiger [K]
+- cube-wild-boar [K]: hog
+- dog [Q]
+- dolphin [Q]
+- eagle [Q]: bird
+- horse [Q]
+- little-bird [Q]
+- little-chick [Q]: chicken
+- llama [Q]: alpaca
+- manta-ray [Q]: sea
+- pig [Q]
+- piranha [Q]: fish
+- pug [Q]: dog
+- red-fox [Q]
+- shark [Q]: sea
+- sheep [Q]
+- small-fish [Q]: sea
+- tropical-fish [Q]: sea
+- whale [Q]: sea
+- wolf [Q]
+- zebra [Q]
+
+### People and health (41)
+
+- active-wheelchair [K]
+- blonde-woman [K]: person girl
+- construction-worker [K]: person builder
+- crutch [K]: injury health
+- defibrillator [K]: AED emergency health
+- electric-wheelchair [K]
+- face-mask [K]: health medical
+- female-doctor [K]: nurse scientist lab coat
+- glasses [K]: spectacles eyewear
+- hearing-aid [K]: deaf health
+- lying-suitcase [K]: luggage travel
+- man-in-a-suit [K]: person businessman
+- man-looking-up [Q]: person
+- man-running [Q]: sport jogging person
+- man-sitting [Q]: person
+- man-sitting-and-cheering [Q]: person fan
+- man-standing-upright [Q]: person
+- man-walking [Q]: person
+- man-waving [Q]: hello person
+- man-with-a-beard [K]: person
+- man-with-dark-hair [K]: person
+- man-with-glasses [K]: person student
+- police-officer [K]: policeman cop
+- power-wheelchair-with-a-headrest [K]
+- scientist [K]: doctor professor lab coat
+- soldier [K]: army
+- suitcase [K]: luggage travel
+- sunglasses [K]: summer eyewear
+- walking-cane [K]: walking stick health
+- wheelchair [K]
+- woman-in-grey [K]: person businesswoman
+- woman-picking-something-up [Q]: person
+- woman-running [Q]: sport jogging person
+- woman-sitting [Q]: person
+- woman-sitting-and-cheering [Q]: person fan
+- woman-walking [Q]: person
+- woman-waving [Q]: hello person
+- woman-with-crutches [K]: person disabled
+- woman-with-hands-on-her-hips [Q]: person
+- woman-with-long-hair [K]: person girl
+- woman-with-purple-hair [K]: person girl
+
+### Fantasy, dungeon and figures (132)
+
+- adventurer [K]: person
+- archer [K]: person bow
+- archery-target [K]: bullseye
+- arrow [K]: direction
+- arrow-for-a-bow [Q]
+- ballista [K]: siege weapon
+- banquet-table [L]: feast
+- barbarian-light [L]: warrior
+- battering-ram [K]: siege weapon
+- battle-axe [L]: weapon
+- beer-keg [L]: barrel
+- black-padlock [Q]: lock
+- blank-wooden-sign [K]
+- blue-banner [L]
+- bomb [K]: cartoon
+- bone [Q]: dog
+- bow [K]
+- broadsword [Q]: weapon
+- broken-heart [Q]: love
+- bronze-coin [K]: money
+- brown-key [Q]: old key
+- castle-gate [K]
+- catapult [K]: siege weapon
+- chest-full-of-gold [L]: treasure
+- closed-book [Q]: reading
+- closed-chest [K]: treasure
+- closed-treasure-chest [Q]
+- coin [Q]: money
+- coin-with-a-star [Q]: money points
+- crossbow [L]: weapon
+- dagger [Q]: knife
+- dart [Q]
+- double-headed-axe [Q]: weapon
+- flag [K]: goal milestone
+- gold-bars [Q]: money ingots
+- gold-coin [K]: money
+- golden-armor [Q]: knight
+- golden-chalice [Q]: goblet
+- golden-crate [K]: box block
+- golden-crown [Q]: king queen
+- golden-ring-with-gems [Q]: jewelry
+- golden-star [Q]: favorite rating
+- golden-sword [Q]
+- green-bottle [L]
+- green-crystal [Q]: gem magic
+- hanging-banner [K]
+- heart [K]: love like
+- hooded-rogue-light [L]: thief
+- ice-snowflake [Q]: winter
+- iron-key [L]
+- jewel [K]: gem diamond
+- key [K]: access password
+- knight [K]: armor medieval
+- knight-in-armor-light [L]
+- knights-shield [L]
+- large-glass-flask [Q]: potion bottle magic
+- large-wooden-barrel [L]
+- leather-armor [Q]
+- leather-backpack [Q]: bag
+- leather-glove [Q]
+- leather-pouch [Q]
+- leather-satchel [Q]: bag
+- lever [K]: switch
+- lit-candle [L]
+- lit-torch [L]: fire
+- mage-light [L]: wizard
+- magic-wand [L]
+- monk [Q]
+- mug-of-beer [L]: ale
+- necklace [Q]: jewelry
+- old-book [Q]: magic
+- old-pirate [K]: captain sailor eye patch
+- open-book [Q]: reading
+- open-spell-book [L]: magic
+- open-treasure-chest [K]
+- orc [K]
+- ornate-book [Q]: spellbook
+- padlock [K]: security
+- parchment [Q]: old paper
+- pink-crystal [Q]: gem magic
+- pink-crystal-cluster [Q]: gems ore mineral
+- plain-gold-ring [Q]: jewelry wedding
+- plate-of-food [L]: meal
+- potion-bottle [K]: magic
+- priest-character [Q]: cleric
+- purple-crystal [Q]: gem magic
+- quiver-with-arrows [L]: archery
+- ranger [Q]: archer
+- rectangular-shield [K]
+- red-heart [Q]: love like
+- ring-of-keys [L]
+- rogue [Q]: thief
+- rolled-scroll [Q]: old paper
+- round-glass-flask [Q]: potion bottle magic
+- round-push-button [K]
+- round-shield [K]
+- royal-crown [Q]: king queen
+- shelf-with-candles [L]
+- short-sword [L]: weapon
+- silver-coin [K]: money
+- silver-key [Q]
+- skeleton-in-a-hood-light [L]: halloween
+- skeleton-mage-light [L]: halloween
+- skeleton-warrior-light [L]: halloween
+- skull [Q]: halloween
+- small-catapult [K]
+- small-skeleton-light [L]: halloween
+- small-wooden-bridge [K]
+- spear [K]
+- spikes [K]
+- spring [K]: coil
+- stack-of-coins [L]: money gold
+- star [K]: favorite rating
+- steel-armor [Q]: knight
+- steel-sword [Q]: weapon
+- stone-statue [K]
+- straw-bed [L]
+- sword [K]
+- sword-and-shield [L]
+- tall-glass-flask [Q]: potion bottle magic
+- toy-cannon [K]
+- travel-trunk [L]: chest
+- treasure-chest-full-of-gold [Q]
+- trebuchet [K]: siege weapon
+- trophy [K]: winner cup award
+- war-hammer [Q]
+- warrior [Q]
+- wide-banner-flag [K]
+- wizard [Q]: magician
+- wizards-staff [L]: magic
+- wooden-bow [Q]: archery
+- wooden-ladder [K]
+
+### Monsters and robots (26)
+
+- bat [Q]: halloween
+- battle-robot [Q]: mech
+- cute-alien [Q]
+- cute-bee [Q]
+- cute-chicken [Q]
+- cute-crab [Q]
+- cute-deer [Q]
+- cute-ghost [Q]: halloween
+- cute-octopus-monster [Q]: cthulhu
+- cute-panda [Q]
+- cute-penguin [Q]
+- cute-pig [Q]
+- cyclops-monster [Q]
+- friendly-robot [Q]: bot AI
+- heavy-mech [Q]: robot
+- little-devil [Q]: demon halloween
+- little-dragon [Q]: fantasy
+- mushroom-creature [Q]
+- skull-monster [Q]: halloween
+- slime [Q]: monster
+- small-robot [K]
+- tree-creature [Q]
+- walking-mech [Q]: robot
+- walking-skeleton [Q]: halloween
+- yellow-dragon [Q]
+- zombie-with-dark-hair [K]: undead halloween
+
+### Nature, camping and garden (174)
+
+- apple-tree [Q]: orchard
+- autumn-tree [K]: fall
+- autumn-tree-with-orange-leaves [Q]: fall
+- axe [K]: tool
+- bamboo [K]: plant
+- bamboo-plant [Q]
+- bandage-roll [Q]: medical first aid
+- bare-tree [Q]: leafless winter
+- battery [Q]: energy AA
+- bedroll [K]: sleeping bag camping
+- beet-growing [Q]: garden
+- bent-palm-tree [K]: beach tropical
+- berry-bush [Q]: shrub
+- birch-tree [Q]
+- birch-tree-in-autumn [Q]: fall
+- broad-green-tree [Q]
+- broken-column [K]: ruin greek
+- brown-mushroom [K]
+- bucket [K]: pail
+- bunch-of-yellow-flowers [K]
+- burning-campfire [Q]: fire
+- burning-match [Q]: fire
+- burning-torch [Q]: fire
+- bush [K]: shrub
+- cactus [Q]: desert
+- campfire [K]
+- campfire-in-a-stone-ring [K]: camping
+- campfire-of-logs [K]: camping
+- campfire-stand [K]: cooking frame
+- camping-pot [Q]
+- canoe [K]: boat
+- canvas-tent [K]: camping
+- carrot-growing-in-soil [K]: garden
+- carrot-plant [Q]: garden
+- caught-fish [K]
+- cloud [L]: weather sky
+- compass [Q]: navigation
+- cone-tree [K]
+- corn-plant [K]: maize crop farm
+- corn-stalk [Q]: maize farm
+- curved-palm-tree [Q]: beach
+- dead-tree [Q]: desert
+- desert-cactus [Q]
+- desert-palm-tree [Q]
+- drinking-bottle [Q]: water
+- earthen-pot [K]: terracotta clay bowl
+- evergreen-pine-tree [Q]: conifer
+- fallen-log [Q]
+- fern-like-plant [Q]
+- first-aid-case [Q]: medical health
+- first-aid-kit [Q]: medical health
+- flashlight [Q]: torch
+- flowering-cactus [Q]: desert
+- flowers [K]: meadow
+- folding-shovel [Q]: spade
+- garden-flower [Q]
+- garden-tree [K]
+- gas-can [Q]: petrol fuel jerrycan
+- green-bush [Q]: shrub
+- green-tent [Q]: camping
+- green-tree [Q]
+- group-of-brown-mushrooms [K]
+- group-of-red-mushrooms [K]: toadstool
+- group-of-trees [L]: forest
+- growing-mushroom [Q]
+- hammer [K]: tool
+- hiking-backpack [Q]: rucksack school bag
+- hills-with-trees [L]
+- hoe [K]: garden tool
+- large-battery [Q]: energy
+- large-bush [K]: shrub
+- large-rock [K]: stone boulder
+- leafy-plant [Q]
+- lettuce-growing [Q]: garden
+- lily-pad [Q]: pond
+- log [Q]: firewood
+- low-poly-tree-stump [K]
+- matchbox [Q]: matches
+- melon-growing-in-soil [K]: garden
+- mossy-rock [Q]: stone
+- mossy-tree-stump [Q]
+- mountain [K]
+- mountain-with-trees [L]
+- mushrooms [K]
+- oak-tree [K]
+- oak-tree-in-autumn [K]: fall
+- old-tree-stump [K]
+- open-barrel [K]
+- open-camping-tent [K]
+- orange-autumn-tree [K]: fall
+- orange-tree [Q]: orchard
+- palm [K]: palm tree tropical
+- palm-tree [K]: beach tropical
+- palm-tree-with-coconuts [K]: beach tropical
+- patch-of-forest [K]
+- pickaxe [K]: tool mining
+- pile-of-firewood [K]: logs
+- pile-of-stones [K]
+- pine-tree [K]: conifer
+- plastic-water-bottle [Q]
+- pointed-fir-tree [L]: pine conifer
+- portable-radio [Q]
+- propane-tank [Q]: gas bottle
+- pumpkin-growing-in-soil [K]: garden
+- pumpkin-plant [Q]: garden
+- purple-flower [K]
+- pyramid [Q]: egypt
+- red-flower [K]: tulip
+- red-food-can [Q]
+- red-mushroom [K]: toadstool fly agaric
+- rice-plant [Q]: farm
+- ripe-corn-plant [Q]: maize farm
+- ripe-wheat [Q]: farm grain
+- rock [Q]: stone
+- rocky-mountain [L]
+- rolled-sleeping-bag [K]: bedroll camping
+- round-cactus [Q]: desert
+- round-tree [K]
+- rounded-fir-tree [K]: conifer
+- scorpion [Q]: desert
+- short-cactus [K]: desert
+- signpost [K]: direction sign
+- simple-tree [K]
+- single-signpost [K]: direction sign
+- small-camping-tent [K]
+- small-cloud [L]: weather sky
+- small-garden-tree [K]
+- small-island [K]
+- smartphone [Q]: mobile phone cell phone
+- snowy-birch-tree [Q]: winter
+- snowy-pine-tree [Q]: winter
+- snowy-rock [Q]: winter
+- snowy-tree [Q]: winter
+- spade [K]: shovel garden tool
+- stack-of-logs [K]: firewood
+- stone-axe [K]: tool
+- stone-hammer [K]: tool
+- stone-head-statue [K]: easter island moai
+- stone-hoe [K]: garden tool
+- stone-obelisk [K]
+- stone-pickaxe [K]: tool mining
+- stone-ring [K]: portal
+- stone-shovel [K]: tool
+- tall-autumn-tree [K]: fall
+- tall-cactus [K]: desert
+- tall-palm-with-coconuts [K]: palm tree tropical
+- tall-pine-tree [K]: conifer
+- tall-rock [K]: stone
+- thin-tree [K]
+- tomato-plant [Q]: garden
+- tree [K]: deciduous
+- tree-log [K]: wood
+- tree-stump-with-rings [Q]
+- tree-with-a-full-crown [K]
+- tropical-palm-tree [Q]: beach
+- tuft-of-grass [Q]
+- turnip-growing-in-soil [K]: garden
+- water-bottle [K]
+- water-lily [K]
+- watermelon-plant [Q]: garden
+- wheat [K]: crop farm grain
+- wheat-stalks [Q]: farm grain
+- wheelie-bin [Q]: garbage trash can
+- wildflowers [Q]: meadow
+- willow-tree [Q]
+- willow-tree-in-autumn [Q]: fall
+- wood-axe [Q]: tool
+- wooden-chest [K]: treasure
+- wooden-fence [K]
+- wooden-planks [K]: lumber wood
+- wooden-raft [Q]
+- workbench [K]
+- workbench-with-an-anvil [K]: blacksmith
+- yellow-flower [K]
+
+### Houses and town (87)
+
+- air-conditioner [Q]: AC unit
+- apartment-block [Q]
+- apartment-building [K]
+- bakery-sign [Q]: shop sign
+- bale-of-hay [Q]: farm straw
+- barbershop-sign [Q]: shop sign
+- beach-umbrella [K]: parasol
+- bell [Q]
+- bell-tower [Q]: church
+- bench-2 [L]: park
+- blacksmiths-workshop [Q]
+- blue-castle [L]
+- bookshop-sign [Q]: shop sign
+- bucket-of-water [L]
+- bungalow [K]: house home
+- business-building [K]: office
+- cauldron [Q]: witch pot
+- church [L]: chapel
+- city-apartment-building [L]
+- commercial-building [K]: office
+- corner-building [L]: city
+- corner-shop-building [K]: store
+- cottage [K]: house home
+- family-house [K]: home
+- farm [K]
+- gazebo [Q]
+- glass-skyscraper [K]: office tower city
+- grain-sack [Q]
+- green-market-stall [K]
+- half-timbered-house [Q]: medieval
+- harbor [K]: port
+- horse-stable [Q]: barn
+- house [Q]: home
+- house-with-a-gable-roof [K]: home
+- house-with-a-garage [K]: home
+- house-with-dormers [K]: home
+- large-family-house [K]: home
+- little-house [K]
+- low-poly-trash-bag [L]: garbage
+- market-cart [K]: wagon
+- market-hall [L]: stalls
+- market-stand [Q]: stall
+- marketplace [K]
+- medieval-inn [Q]: tavern
+- mine-entrance [K]
+- modern-skyscraper [K]: office tower city
+- oak-barrel [Q]
+- office-building [K]
+- old-windmill [Q]: farm
+- parasol [K]: sunshade umbrella
+- pharmacy-sign [Q]: shop sign medicine
+- planter-box [K]: garden
+- red-market-stall [K]
+- red-windmill [L]
+- rooftop-water-tower [L]
+- round-fountain [K]
+- sack [L]: bag
+- sawmill [Q]
+- sheep-pasture [K]: farm
+- shop [Q]: store
+- shop-building [K]: store
+- skyscraper [K]: office tower city
+- small-castle [K]
+- small-house-with-a-porch [K]: home
+- smithy [L]: blacksmith building
+- stepped-skyscraper [K]: office tower city
+- stone-house-block [Q]: medieval tower floor
+- stone-well [L]
+- store-with-an-awning [K]: shop
+- suburban-house [K]: home
+- tall-skyscraper [K]: office tower city
+- target [L]: goal bullseye
+- tavern [L]: inn pub
+- town-house [L]: building
+- two-story-house [K]: home
+- village [K]
+- village-house [L]: home
+- water-well [Q]
+- watermill [K]
+- watermill-wheel [K]
+- wheelbarrow [L]: garden
+- windmill [K]: farm
+- windmill-sails [K]
+- wizard-tower [K]
+- wooden-canopy [L]: shelter medieval pavilion
+- wooden-cart [Q]: wagon
+- wooden-wheel [K]
+
+### Streets and signs (27)
+
+- city-bench [K]
+- construction-barrier [K]: roadworks
+- construction-cone [K]: roadworks traffic cone
+- crossroad [K]: road intersection
+- double-street-lamp-2 [Q]
+- double-street-light [K]
+- dumpster [K]: garbage container
+- euro-pallet [K]: wood
+- fire-hydrant [L]
+- modern-street-lamp [K]: street light
+- no-parking-sign [Q]: road sign
+- open-dumpster [K]: garbage
+- park-tree [K]
+- power-pole [K]: electricity utility
+- red-stop-sign [Q]: road sign
+- retro-street-light [K]
+- road-barrier [K]
+- roundabout [K]: road
+- stack-of-planks [K]: lumber
+- stop-sign [K]: road sign
+- street-light [Q]: street lamp
+- streetlight [L]: street lamp
+- traffic-light [K]: traffic signal
+- traffic-light-on-a-pole [L]
+- triangle-warning-sign [Q]: road sign
+- warning-light [K]: roadworks
+- warning-sign [K]: road sign
+
+### Cars, trucks and racing (56)
+
+- ambulance [K]
+- ambulance-2 [Q]: emergency vehicle
+- bicycle [Q]: bike
+- car-wheel [K]: tire
+- city-bus [Q]: public transport
+- city-taxi [L]: cab
+- compact-car [Q]
+- covered-grandstand [K]: stadium seats
+- delivery-van [K]: box truck
+- event-tent [K]: pavilion
+- family-car [L]: sedan
+- fire-truck [K]: fire engine
+- flatbed-truck [K]
+- futuristic-race-car [K]
+- garbage-truck [K]: bin lorry
+- green-flag [K]
+- green-truck [K]: lorry
+- hatchback [L]: car
+- monster-truck [K]: toy car
+- orange-traffic-cone [Q]
+- police-car [K]
+- police-car-with-lights [L]
+- police-patrol-car [Q]
+- pylon [K]: cone
+- question-mark-box [K]: mystery box
+- race-car [K]: formula
+- race-start-gantry [K]
+- race-track-barrier [K]
+- racing-car [Q]
+- racing-wheel [K]: tire
+- radar-on-a-tripod [K]: speed camera
+- red-flag [K]
+- red-tram [Q]: train streetcar
+- school-bus [Q]: yellow bus
+- sedan [K]: car
+- sports-hatchback [K]: car
+- sports-sedan [K]: car
+- start-light [K]: race traffic light
+- station-wagon [L]: car estate
+- suv [K]: car
+- taxi [K]: cab
+- toy-banana [K]
+- toy-drag-racer [K]: toy car
+- toy-pickup-truck [K]: toy car
+- toy-race-car [K]
+- toy-speedster [K]: toy car
+- toy-suv [K]: toy car
+- tractor [K]: farm
+- tractor-with-a-shovel [K]: loader digger
+- traffic-cone [K]
+- traffic-lights [Q]: traffic signal
+- traffic-sign [Q]: road sign
+- truck [K]: lorry
+- van [K]
+- vintage-toy-race-car [K]
+- yellow-taxi [Q]: cab
+
+### Trains, ships and the sea (59)
+
+- airboat [K]: fan boat swamp
+- buoy [K]
+- buoy-with-a-flag [K]
+- cargo-ship [K]: container ship freight
+- city-train [K]: commuter train
+- classic-tram [K]: streetcar
+- coal-wagon [K]: freight train
+- container-wagon [K]: freight train
+- crate-of-bottles [K]
+- cruise-ship [Q]: travel
+- diesel-locomotive [K]: train engine
+- double-decker-train [K]
+- electric-locomotive [K]: train engine
+- freight-car [K]: train wagon
+- ghost-ship [K]: pirate
+- harbor-tugboat [K]
+- high-speed-train [K]: bullet train
+- houseboat [K]
+- large-pirate-ship [K]
+- large-sailing-ship [K]
+- lifeboat [Q]
+- loaded-cargo-ship [K]: container ship freight
+- low-poly-ship-cannon [K]: pirate
+- low-poly-treasure-chest [K]: pirate
+- lumber-wagon [K]: freight train
+- modern-tram [K]: streetcar light rail
+- motor-yacht [K]: speedboat
+- ocean-liner [K]: cruise ship
+- old-sailing-ship [Q]
+- paddle [K]: oar
+- passenger-carriage-of-a-steam-train [K]
+- passenger-ship [K]: cruise ship ferry
+- pirate-ship [K]
+- racing-boat [K]: speedboat
+- rounded-tram [K]: streetcar
+- rowing-boat [K]: rowboat
+- rum-bottle [K]
+- sailboat [K]: sailing
+- sailboat-with-a-large-sail [K]: sailing
+- sailing-ship [K]
+- ship-barrel [K]
+- shipping-container [K]: cargo freight
+- small-fishing-boat [K]
+- small-pirate-ship [K]
+- small-rowing-boat [K]: rowboat
+- small-ship [K]
+- speedboat [K]: motorboat
+- sporty-speedboat [K]: motorboat
+- standing-arrow-sign [K]: direction
+- steam-locomotive [K]: steam train engine
+- stone-fort-tower [K]: castle
+- subway-train [K]: metro underground
+- tank-wagon [K]: freight train
+- tiny-sailing-ship [K]
+- tow-boat [K]
+- tugboat [K]
+- viking-ship [Q]: longship
+- wooden-boat [Q]: rowing boat
+- wooden-crate [K]: box
+
+### Space (61)
+
+- alien-in-a-space-suit [K]
+- asteroid [Q]: space rock
+- astronaut [K]: spaceman
+- astronaut-with-a-jetpack [K]: spaceman
+- cargo-spaceship [K]
+- computer-desk [K]
+- control-computer [K]: console
+- control-desk-with-screens [K]: console
+- crater [K]: moon
+- drilling-rig [L]: mining
+- eye-drone [Q]: robot
+- fast-spaceship [K]: speeder
+- flying-saucer [K]: UFO alien
+- futuristic-chair [Q]
+- futuristic-desk [Q]
+- generator-machine [K]
+- glass-dome [K]: space base
+- green-flying-saucer [K]: UFO alien
+- green-planet [Q]: earth space
+- health-pack [Q]: medical
+- hologram-table-with-a-planet [K]
+- key-card [Q]: access
+- large-flying-saucer [K]: UFO alien
+- large-hangar [K]
+- large-satellite-dish [K]: antenna
+- large-space-fighter [Q]: spaceship
+- large-space-truck [L]: rover
+- light-space-fighter [Q]: spaceship
+- locker [Q]
+- lunar-lander [L]: moon landing
+- metal-mug [Q]
+- meteor [K]: asteroid
+- meteor-with-craters [K]: asteroid
+- mining-spaceship [K]
+- monorail-train [K]
+- moon [Q]: space
+- moon-rover [K]: space vehicle
+- orange-planet [Q]: space mars
+- planet [Q]: space
+- purple-alien [K]: monster space
+- racing-spaceship [K]
+- radio-transmitter [K]: antenna
+- rock-with-crystals [K]
+- rocket-ship [Q]: spaceship
+- round-flying-saucer [K]: UFO alien
+- round-spaceship [Q]
+- satellite-dish [K]: antenna
+- satellite-receiver [Q]: antenna
+- small-spaceship [K]: speeder
+- solar-panel-on-a-stand [L]: energy
+- space-base-garage [L]: mars moon
+- space-base-module [L]: mars moon
+- space-fighter [Q]: spaceship
+- space-truck [L]: rover
+- spaceship [K]: speeder
+- stacked-space-cargo [L]
+- syringe [Q]: medical vaccine
+- tall-storage-container [K]
+- tall-wind-turbine [L]: energy green
+- toy-ray-gun [K]
+- turret [K]
+
+### Factory and work (30)
+
+- conveyor-belt [K]: factory
+- factory [K]: industry plant
+- factory-chimney [K]: smokestack
+- factory-crane [K]
+- factory-machine [K]
+- factory-scanner [K]: quality check
+- factory-with-chimneys [K]: industry
+- freight-container [K]: cargo
+- gear [K]: cogwheel settings
+- hopper [K]: funnel
+- industrial-building [K]: factory
+- industrial-hall [K]: factory
+- large-cardboard-parcel [K]: package box
+- large-gear [K]: cogwheel settings
+- large-screen [K]: monitor
+- large-warehouse [K]: logistics
+- machine-with-a-window [K]: factory
+- orange-warning-light [K]
+- pipe-with-a-valve [K]: plumbing
+- piston [K]: hydraulic
+- production-plant [K]: factory
+- robot-arm [K]: industrial robot automation
+- roller-conveyor [K]: factory
+- solar-panel [K]: energy green
+- solar-panels [K]: solar energy green
+- storage-tank [K]: industry
+- warehouse [K]: storage logistics
+- water-tower [K]
+- welding-robot-arm [K]: industrial robot automation
+- wind-turbine [K]: wind energy green
+
+### Holidays and Halloween (91)
+
+- bone-2 [L]
+- broken-bench [K]
+- broken-gravestone [K]: tombstone halloween
+- broken-wooden-fence [K]
+- bundled-hay-bale [K]: farm straw
+- candle [K]
+- christmas-stocking-with-a-candy-cane [K]
+- christmas-wreath-with-a-bow [K]
+- coffin [K]: halloween
+- coffin-with-decorations [L]: halloween
+- colorful-string-lights [K]: christmas lights
+- crooked-pine-tree [K]: halloween
+- cross-gravestone [K]: tombstone halloween
+- crypt [K]: graveyard
+- dead-tree-with-a-skull [L]: halloween
+- decorated-christmas-tree [K]
+- decorated-gingerbread-man [K]: christmas
+- double-street-lamp [K]: lamp post
+- dreidel [K]: hanukkah jewish
+- farmer [K]: gravedigger gardener straw hat
+- fine-snowflake [K]: winter
+- fire-basket [K]: torch
+- ghost [K]: halloween
+- gingerbread-woman [K]: christmas
+- glass-lantern [K]
+- glowing-jack-o-lantern [L]: carved pumpkin halloween
+- grave [K]: graveyard
+- gravestone [K]: tombstone halloween
+- graveyard-gate [L]
+- green-candy-cane [K]: christmas
+- green-christmas-stocking [K]
+- green-string-lights [K]: christmas lights
+- group-of-candles [K]
+- hay-bale [K]: farm straw
+- iron-fence [K]
+- jack-o-lantern [K]: carved pumpkin halloween
+- kinara [K]: kwanzaa candles
+- kwanzaa-unity-cup [K]: kikombe
+- lantern-with-a-candle [K]
+- large-crypt [K]: mausoleum graveyard
+- long-gift-box-with-a-bow [K]: present christmas
+- long-sled [K]: sleigh winter
+- menorah [K]: hanukkah jewish
+- menorah-with-candles [K]: hanukkah jewish
+- nutcracker [K]: christmas
+- obelisk [K]
+- old-coffin [K]: halloween
+- old-street-lamp [K]: lamp post
+- orange-pine-tree [L]: autumn fall
+- orange-pumpkin [L]: autumn
+- pile-of-snow [K]: winter
+- present-with-a-bow [K]: gift box christmas birthday
+- red-candy-cane [K]: christmas
+- red-christmas-stocking [K]
+- red-string-lights [K]: christmas lights
+- reindeer [K]: christmas
+- round-gift-box [K]: present christmas birthday
+- round-gift-box-with-a-bow [K]: present christmas
+- round-gravestone [K]: tombstone halloween
+- shovel [K]: spade
+- shrine-with-candles [L]
+- six-pointed-snowflake [K]: winter
+- skeleton [K]: halloween
+- skull-on-a-post [L]: halloween
+- skull-with-a-candle [L]: halloween
+- sled [K]: sleigh winter
+- snowflake [K]: winter
+- snowman [K]: winter christmas
+- snowman-with-a-hat [K]: winter christmas
+- snowy-christmas-tree-with-decorations [K]
+- snowy-fir-tree [K]: winter
+- spooky-bare-tree [L]: halloween
+- spooky-crypt [L]: graveyard halloween
+- standing-lantern [L]: halloween
+- stone-cross [K]: grave
+- tall-jack-o-lantern [K]: carved pumpkin halloween
+- tall-snowy-fir-tree [K]: winter
+- three-candles [L]
+- tombstone [L]: gravestone halloween
+- toy-steam-train [K]: christmas
+- toy-train-wagon [K]
+- urn [K]
+- vampire [K]: halloween dracula
+- wide-gravestone [K]: tombstone halloween
+- winter-lantern [K]: christmas
+- wooden-cross [K]: grave
+- wrapped-gift-box [K]: present christmas birthday
+- wrapped-present [K]: gift box christmas birthday
+- wreath [K]: christmas
+- yellow-pumpkin [L]: autumn
+- zombie [K]: halloween
+
+## Makers
+
+The clay icons are by Mint. The low-poly models are by Kenney (kenney.nl), Quaternius (quaternius.com) and Kay Lousberg (kaylousberg.com); Mint drew the pictures from them. All CC0.
