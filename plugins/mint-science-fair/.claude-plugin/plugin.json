@@ -1,0 +1,36 @@
+{
+  "name": "mint-science-fair",
+  "displayName": "Science Fair Projects: Ideas, Experiments & Display Boards for Kids by Mint",
+  "version": "1.0.0",
+  "description": "Find a science fair project that fits the grade, the time left and what's in the house, and get it done. Claude helps turn an idea into a question that can be measured, sets up the table, checks the numbers, picks the right graph, lays out the display board and plays the judge, and the child does the science. Forty experiments with what usually happens and why, from one evening (it's due tomorrow) to three weeks, for kindergarten to ninth grade, plus plans for teachers. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-science-fair",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "science-fair",
+    "science-project",
+    "experiments",
+    "stem",
+    "kids",
+    "homework",
+    "hypothesis",
+    "elementary-school",
+    "middle-school",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-science-fair#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "learning",
+    "subject": "science",
+    "object_acted_on": [
+      "courses-lessons"
+    ]
+  }
+}

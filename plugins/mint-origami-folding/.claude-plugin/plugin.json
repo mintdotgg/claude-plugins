@@ -1,0 +1,36 @@
+{
+  "name": "mint-origami-folding",
+  "displayName": "Origami & Paper Folding: Step-by-Step Models in 3D by Mint",
+  "version": "1.0.0",
+  "description": "Fold paper cranes, jumping frogs, boats, foxes, tulips, hearts, gift boxes and paper airplanes step by step, without getting lost on tricky creases. Open the matching animal or object in 3D to see its shape, learn the core bases (Square, Waterbomb, Bird and Windmill) in plain words, turn ordinary printer paper into a true square, and troubleshoot any step that won't lie flat. Sixteen classic models from ages 4+ to intermediate. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-origami-folding",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "origami",
+    "paper-folding",
+    "paper-crafts",
+    "paper-airplane",
+    "crafts",
+    "kids-activities",
+    "diy",
+    "handmade",
+    "arts-and-crafts",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-origami-folding#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "arts-crafts",
+    "subject": "the-arts",
+    "object_acted_on": [
+      "courses-lessons"
+    ]
+  }
+}

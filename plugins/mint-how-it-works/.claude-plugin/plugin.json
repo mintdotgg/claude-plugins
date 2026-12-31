@@ -1,0 +1,36 @@
+{
+  "name": "mint-how-it-works",
+  "displayName": "How Things Work: Machines, Inventions & Science in 3D by Mint",
+  "version": "1.0.0",
+  "description": "How does a microwave oven work? A saxophone? A steam engine? The thing itself opens in the chat in 3D; you turn it and find the part that matters. Claude explains the one idea behind it, what causes what, what most people get wrong, and an experiment with things from your kitchen. More than fifty machines and inventions, among them a telegraph key of 1844, an electric motor of 1837 and the first plane to fly faster than sound. For curious people, parents, STEM lessons and homeschooling. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-how-it-works",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "how-things-work",
+    "stem",
+    "science",
+    "physics",
+    "inventions",
+    "machines",
+    "experiments",
+    "homeschool",
+    "kids",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-how-it-works#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "learning",
+    "subject": "science",
+    "object_acted_on": [
+      "courses-lessons"
+    ]
+  }
+}

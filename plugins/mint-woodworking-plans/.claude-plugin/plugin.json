@@ -1,0 +1,36 @@
+{
+  "name": "mint-woodworking-plans",
+  "displayName": "Woodworking & DIY Plans: Cut Lists & Joinery in 3D by Mint",
+  "version": "1.0.0",
+  "description": "Build real wood furniture and weekend DIY projects with cut lists that actually add up. Open a side table, bookshelf, planter box, picnic table, cutting board or dovetail crate in 3D to check proportions from every side, then follow verified lumber cut lists (real US actual sizes and millimeters), shopping lists, beginner-to-intermediate joinery options, wood-movement rules, finishes and shop safety. Resize any plan to fit your space. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-woodworking-plans",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "woodworking",
+    "diy",
+    "woodworking-plans",
+    "cut-list",
+    "furniture",
+    "carpentry",
+    "joinery",
+    "workshop",
+    "home-improvement",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-woodworking-plans#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "home",
+    "object_acted_on": [
+      "designs-media",
+      "courses-lessons"
+    ]
+  }
+}

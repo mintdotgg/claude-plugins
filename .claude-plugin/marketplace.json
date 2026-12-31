@@ -182,6 +182,356 @@
         "game-night",
         "new-years-eve"
       ]
+    },
+    {
+      "name": "mint-memory-palace",
+      "source": "./plugins/mint-memory-palace",
+      "description": "Learn things by heart and still know them next week. Claude turns your list, terms, dates, vocabulary or speech into pictures, puts a 3D object you can turn at each stop of a walk through your own home, and then quizzes you: right away, tomorrow and before the exam. With a picture for every number from 00 to 99, finished memory palaces for the cranial nerves, the Bill of Rights and the OSI layers, and a study plan up to your test. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-memory-palace",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "memorize",
+        "memory-palace",
+        "mnemonics",
+        "study",
+        "exam",
+        "flashcards",
+        "learning",
+        "students",
+        "vocabulary",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-preschool-games",
+      "source": "./plugins/mint-preschool-games",
+      "description": "Ten minutes of learning games for children from 2 to 7, with a grown-up beside them. Claude asks a riddle, the child guesses, and the fox, the robot or the elephant appears in 3D, ready to be turned. Letters and first sounds, counting, colors, animals, rhymes and first words, practice for speech sounds such as s, r, k and th, and ready-made plans for circle time, a week or homeschooling. For parents, preschool and kindergarten teachers, and speech therapists. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-preschool-games",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "preschool",
+        "kindergarten",
+        "toddler",
+        "learning-games",
+        "alphabet",
+        "counting",
+        "speech-therapy",
+        "homeschool",
+        "kids",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-blender-lessons",
+      "source": "./plugins/mint-blender-lessons",
+      "description": "Learn Blender by modeling real things. A table, a barrel, a gear or a fox opens in the chat in 3D; you turn it and see which simple shapes it's made of. Claude walks you through it in a few steps with the keys to press, looks at your screenshot and names the one thing to change first. A course of thirty objects in four weeks with real dimensions, a project for every day, and quick help when a bevel, a boolean or the shading goes wrong. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-blender-lessons",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "blender",
+        "learn-blender",
+        "3d-modeling",
+        "blender-tutorial",
+        "blender-course",
+        "3d-art",
+        "low-poly",
+        "game-assets",
+        "beginner",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-writing-prompts",
+      "source": "./plugins/mint-writing-prompts",
+      "description": "A creative writing prompt a day, with an object in front of you. A suitcase on a platform, a watch engraved for somebody, a fox at three in the morning: turn it in 3D, write for ten minutes and send whatever you have. Claude answers like a good reader, with one sentence that works, one question and one thing to try, and your text stays yours. For short stories, novels and poems, for writer's block, characters and invented worlds, and for creative writing classes. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-writing-prompts",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "creative-writing",
+        "writing-prompts",
+        "story-ideas",
+        "short-stories",
+        "novel",
+        "poetry",
+        "writers-block",
+        "characters",
+        "worldbuilding",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-how-it-works",
+      "source": "./plugins/mint-how-it-works",
+      "description": "How does a microwave oven work? A saxophone? A steam engine? The thing itself opens in the chat in 3D; you turn it and find the part that matters. Claude explains the one idea behind it, what causes what, what most people get wrong, and an experiment with things from your kitchen. More than fifty machines and inventions, among them a telegraph key of 1844, an electric motor of 1837 and the first plane to fly faster than sound. For curious people, parents, STEM lessons and homeschooling. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-how-it-works",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "how-things-work",
+        "stem",
+        "science",
+        "physics",
+        "inventions",
+        "machines",
+        "experiments",
+        "homeschool",
+        "kids",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-math-objects",
+      "source": "./plugins/mint-math-objects",
+      "description": "A math tutor who puts things on the table. A barrel, a tire, a ladder or a cardboard box opens in the chat in 3D with its real size; you turn it, guess, and work it out, with hints instead of answers. Area, volume, angles, fractions, percent, ratio, probability and estimation for grades 2 to 10, your own homework, practice before a test, and ready-made lessons and worksheets for parents and teachers. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-math-objects",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "math-tutor",
+        "geometry",
+        "word-problems",
+        "fractions",
+        "volume",
+        "homework-help",
+        "math-practice",
+        "homeschool",
+        "teachers",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-english-speaking",
+      "source": "./plugins/mint-english-speaking",
+      "description": "Practice speaking English every day. You get a card and a 3D object to look at, one minute to think and two minutes to talk, with the microphone or in voice mode. Claude tells you what came across, one thing you did well and two things to fix, and then lets you say it again. Thirty-one speaking cards with questions to discuss and useful phrases, whole practice tests for the speaking part of IELTS, interviews and presentations, and lessons for a class. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-english-speaking",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "english",
+        "speaking-practice",
+        "learn-english",
+        "conversation",
+        "ielts",
+        "esl",
+        "cue-cards",
+        "exam-prep",
+        "language-learning",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-kids-crafts",
+      "source": "./plugins/mint-kids-crafts",
+      "description": "Crafts for kids with what you already have at home. The castle, the pig or the rocket opens in the chat in 3D, your child turns it and sees what it's made of, and then you build it together: from clay and play dough, cardboard boxes, paper, bottles and egg cartons, or cookie dough. 38 projects with age, time, materials, a few clear steps and the one trick that matters, ideas for rainy days, birthday parties and theme weeks, and art lessons for preschool and elementary school. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-kids-crafts",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "crafts",
+        "crafts-for-kids",
+        "art-projects",
+        "clay",
+        "cardboard",
+        "paper-crafts",
+        "diy",
+        "kids-activities",
+        "preschool",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-tabletop-prep",
+      "source": "./plugins/mint-tabletop-prep",
+      "description": "For game masters and dungeon masters (fantasy first): NPCs with a want and a secret, encounters that are more than a fight, loot with a story, places, small dungeons, and a whole session prepared in ten minutes. Put treasure, monsters and clues on the table in 3D so players turn them and find what's hidden. 146 handouts looked at from all sides (58 with something to find), 24 people, 16 encounters, 20 finds and three finished dungeons for every tabletop RPG. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-tabletop-prep",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "tabletop-rpg",
+        "game-master",
+        "dungeon-master",
+        "npc",
+        "encounters",
+        "loot",
+        "one-shot",
+        "campaign",
+        "ttrpg",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-science-fair",
+      "source": "./plugins/mint-science-fair",
+      "description": "Find a science fair project that fits the grade, the time left and what's in the house, and get it done. Claude helps turn an idea into a question that can be measured, sets up the table, checks the numbers, picks the right graph, lays out the display board and plays the judge, and the child does the science. Forty experiments with what usually happens and why, from one evening (it's due tomorrow) to three weeks, for kindergarten to ninth grade, plus plans for teachers. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-science-fair",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "science-fair",
+        "science-project",
+        "experiments",
+        "stem",
+        "kids",
+        "homework",
+        "hypothesis",
+        "elementary-school",
+        "middle-school",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-crochet-patterns",
+      "source": "./plugins/mint-crochet-patterns",
+      "description": "Crochet stuffed animals and amigurumi with stitch counts that actually add up. Open the bee, fox, frog, dinosaur or snowman in 3D, turn it to see where the ears, wings and legs belong, and follow verified round-by-round patterns in US terms (with UK conversion on request). Fifteen complete beginner-to-intermediate patterns plus building blocks for balls, cones, tubes and ovals to design your own animal, resize for bulky or DK weight, or fix cupping, ruffling and miscounts. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-crochet-patterns",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "crochet",
+        "amigurumi",
+        "crochet-patterns",
+        "plushies",
+        "stuffed-animals",
+        "crafts",
+        "diy",
+        "handmade",
+        "beginner-crochet",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-woodworking-plans",
+      "source": "./plugins/mint-woodworking-plans",
+      "description": "Build real wood furniture and weekend DIY projects with cut lists that actually add up. Open a side table, bookshelf, planter box, picnic table, cutting board or dovetail crate in 3D to check proportions from every side, then follow verified lumber cut lists (real US actual sizes and millimeters), shopping lists, beginner-to-intermediate joinery options, wood-movement rules, finishes and shop safety. Resize any plan to fit your space. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-woodworking-plans",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "woodworking",
+        "diy",
+        "woodworking-plans",
+        "cut-list",
+        "furniture",
+        "carpentry",
+        "joinery",
+        "workshop",
+        "home-improvement",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-daily-riddles",
+      "source": "./plugins/mint-daily-riddles",
+      "description": "A fresh brain teaser, logic puzzle, or visual riddle every day of the month — with a real 3D object you can spin right in the chat. Includes 31 daily logic, math, lateral-thinking and observation puzzles with progressive hints (no accidental spoilers), 12 family-friendly riddles where the answer pops up in 3D after you guess, and Two-Truths-and-a-Lie 3D visual challenges. Track your streak and come back tomorrow for a new puzzle. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-daily-riddles",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "riddles",
+        "brain-teasers",
+        "logic-puzzles",
+        "daily-puzzle",
+        "trivia",
+        "word-games",
+        "math-puzzles",
+        "family-games",
+        "mind-games",
+        "3d"
+      ]
+    },
+    {
+      "name": "mint-origami-folding",
+      "source": "./plugins/mint-origami-folding",
+      "description": "Fold paper cranes, jumping frogs, boats, foxes, tulips, hearts, gift boxes and paper airplanes step by step, without getting lost on tricky creases. Open the matching animal or object in 3D to see its shape, learn the core bases (Square, Waterbomb, Bird and Windmill) in plain words, turn ordinary printer paper into a true square, and troubleshoot any step that won't lie flat. Sixteen classic models from ages 4+ to intermediate. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-origami-folding",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "origami",
+        "paper-folding",
+        "paper-crafts",
+        "paper-airplane",
+        "crafts",
+        "kids-activities",
+        "diy",
+        "handmade",
+        "arts-and-crafts",
+        "3d"
+      ]
     }
   ]
 }

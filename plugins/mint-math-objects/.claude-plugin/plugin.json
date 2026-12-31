@@ -1,0 +1,37 @@
+{
+  "name": "mint-math-objects",
+  "displayName": "Math Tutor: Geometry, Fractions & Word Problems in 3D by Mint",
+  "version": "1.0.0",
+  "description": "A math tutor who puts things on the table. A barrel, a tire, a ladder or a cardboard box opens in the chat in 3D with its real size; you turn it, guess, and work it out, with hints instead of answers. Area, volume, angles, fractions, percent, ratio, probability and estimation for grades 2 to 10, your own homework, practice before a test, and ready-made lessons and worksheets for parents and teachers. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-math-objects",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "math-tutor",
+    "geometry",
+    "word-problems",
+    "fractions",
+    "volume",
+    "homework-help",
+    "math-practice",
+    "homeschool",
+    "teachers",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-math-objects#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "learning",
+    "subject": "maths",
+    "object_acted_on": [
+      "problems-puzzles",
+      "courses-lessons"
+    ]
+  }
+}

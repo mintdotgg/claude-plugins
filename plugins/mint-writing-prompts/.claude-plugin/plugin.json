@@ -1,0 +1,36 @@
+{
+  "name": "mint-writing-prompts",
+  "displayName": "Creative Writing Prompts & Daily Practice: Story Ideas in 3D by Mint",
+  "version": "1.0.0",
+  "description": "A creative writing prompt a day, with an object in front of you. A suitcase on a platform, a watch engraved for somebody, a fox at three in the morning: turn it in 3D, write for ten minutes and send whatever you have. Claude answers like a good reader, with one sentence that works, one question and one thing to try, and your text stays yours. For short stories, novels and poems, for writer's block, characters and invented worlds, and for creative writing classes. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-writing-prompts",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "creative-writing",
+    "writing-prompts",
+    "story-ideas",
+    "short-stories",
+    "novel",
+    "poetry",
+    "writers-block",
+    "characters",
+    "worldbuilding",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-writing-prompts#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "writing",
+    "subject": "the-arts",
+    "object_acted_on": [
+      "files-documents"
+    ]
+  }
+}

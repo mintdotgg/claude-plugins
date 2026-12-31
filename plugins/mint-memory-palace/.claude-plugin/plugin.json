@@ -1,0 +1,36 @@
+{
+  "name": "mint-memory-palace",
+  "displayName": "Memorize Anything: Memory Palace & Mnemonics in 3D by Mint",
+  "version": "1.0.0",
+  "description": "Learn things by heart and still know them next week. Claude turns your list, terms, dates, vocabulary or speech into pictures, puts a 3D object you can turn at each stop of a walk through your own home, and then quizzes you: right away, tomorrow and before the exam. With a picture for every number from 00 to 99, finished memory palaces for the cranial nerves, the Bill of Rights and the OSI layers, and a study plan up to your test. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-memory-palace",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "memorize",
+    "memory-palace",
+    "mnemonics",
+    "study",
+    "exam",
+    "flashcards",
+    "learning",
+    "students",
+    "vocabulary",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-memory-palace#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "learning",
+    "subject": "education",
+    "object_acted_on": [
+      "courses-lessons"
+    ]
+  }
+}

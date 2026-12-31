@@ -1,0 +1,36 @@
+{
+  "name": "mint-kids-crafts",
+  "displayName": "Crafts for Kids: Clay, Cardboard & Paper Projects in 3D by Mint",
+  "version": "1.0.0",
+  "description": "Crafts for kids with what you already have at home. The castle, the pig or the rocket opens in the chat in 3D, your child turns it and sees what it's made of, and then you build it together: from clay and play dough, cardboard boxes, paper, bottles and egg cartons, or cookie dough. 38 projects with age, time, materials, a few clear steps and the one trick that matters, ideas for rainy days, birthday parties and theme weeks, and art lessons for preschool and elementary school. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-kids-crafts",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "crafts",
+    "crafts-for-kids",
+    "art-projects",
+    "clay",
+    "cardboard",
+    "paper-crafts",
+    "diy",
+    "kids-activities",
+    "preschool",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-kids-crafts#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "arts-crafts",
+    "subject": "the-arts",
+    "object_acted_on": [
+      "courses-lessons"
+    ]
+  }
+}

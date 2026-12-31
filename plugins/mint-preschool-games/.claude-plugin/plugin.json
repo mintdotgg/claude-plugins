@@ -1,0 +1,36 @@
+{
+  "name": "mint-preschool-games",
+  "displayName": "Preschool Learning Games: Letters, Counting & Speech in 3D by Mint",
+  "version": "1.0.0",
+  "description": "Ten minutes of learning games for children from 2 to 7, with a grown-up beside them. Claude asks a riddle, the child guesses, and the fox, the robot or the elephant appears in 3D, ready to be turned. Letters and first sounds, counting, colors, animals, rhymes and first words, practice for speech sounds such as s, r, k and th, and ready-made plans for circle time, a week or homeschooling. For parents, preschool and kindergarten teachers, and speech therapists. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-preschool-games",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "preschool",
+    "kindergarten",
+    "toddler",
+    "learning-games",
+    "alphabet",
+    "counting",
+    "speech-therapy",
+    "homeschool",
+    "kids",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-preschool-games#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "learning",
+    "subject": "education",
+    "object_acted_on": [
+      "courses-lessons"
+    ]
+  }
+}

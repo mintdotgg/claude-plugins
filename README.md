@@ -11,6 +11,20 @@ Games, stories, lessons and a room planner for the chat, with things that you ca
 | [Learn to Draw](plugins/mint-drawing-coach) | An exercise with an object that you turn until the view is right, then an honest look at your drawing |
 | [Room Planner](plugins/mint-room-planner) | Your room to scale and in 3D, two or three layouts, and a check of doors, drawers and walkways |
 | [3D Icons & Clip Art](plugins/mint-3d-icons) | 2,000 pictures without a background for pages, slides and worksheets |
+| [Memorize Anything](plugins/mint-memory-palace) | Turns a list, a speech or a date into a walk through your own home, with an object at every stop, and quizzes you at the right time |
+| [Preschool Learning Games](plugins/mint-preschool-games) | A riddle, a guess, and the fox appears in 3D: letters, counting, rhymes and speech sounds for children from 2 to 7 |
+| [Learn Blender](plugins/mint-blender-lessons) | A real object to model, the steps with their keys, and an honest look at your screenshot |
+| [Creative Writing Prompts](plugins/mint-writing-prompts) | An object and a prompt a day, ten minutes of writing, and a good reader who leaves your text yours |
+| [How Things Work](plugins/mint-how-it-works) | Machines and inventions you can turn: one simple idea, what most people get wrong, and an experiment |
+| [Math Tutor](plugins/mint-math-objects) | Real things with their real sizes: see, guess, work it out, with hints instead of answers |
+| [English Speaking Practice](plugins/mint-english-speaking) | A topic card and an object, two minutes of talking, two corrections, then once more |
+| [Crafts for Kids](plugins/mint-kids-crafts) | Look at the castle or the pig from all sides, then build it with what you have at home |
+| [Tabletop RPG Prep](plugins/mint-tabletop-prep) | People, encounters, loot and small dungeons for game masters, and handouts your players can turn in 3D |
+| [Science Fair Projects](plugins/mint-science-fair) | From an idea to a real experiment: the question, the table, the graph, the board and practice with a judge |
+| [Crochet Patterns](plugins/mint-crochet-patterns) | Fifteen stitch-checked amigurumi patterns and building blocks, with a 3D model to turn so you see where every piece belongs |
+| [Woodworking & DIY Plans](plugins/mint-woodworking-plans) | Cut lists, lumber shopping lists and step-by-step furniture projects with 3D reference models |
+| [Daily Riddles & Brain Teasers](plugins/mint-daily-riddles) | Daily 3D clue puzzles and brain teasers: turn the object to spot what solves the riddle |
+| [Origami & Paper Folding](plugins/mint-origami-folding) | Step-by-step paper folding models with a 3D reference to turn from every angle |
 
 ## Play a five-minute case
 

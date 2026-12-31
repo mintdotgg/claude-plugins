@@ -1,0 +1,36 @@
+{
+  "name": "mint-english-speaking",
+  "displayName": "English Speaking Practice: Conversation & Exam Cards in 3D by Mint",
+  "version": "1.0.0",
+  "description": "Practice speaking English every day. You get a card and a 3D object to look at, one minute to think and two minutes to talk, with the microphone or in voice mode. Claude tells you what came across, one thing you did well and two things to fix, and then lets you say it again. Thirty-one speaking cards with questions to discuss and useful phrases, whole practice tests for the speaking part of IELTS, interviews and presentations, and lessons for a class. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-english-speaking",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "english",
+    "speaking-practice",
+    "learn-english",
+    "conversation",
+    "ielts",
+    "esl",
+    "cue-cards",
+    "exam-prep",
+    "language-learning",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-english-speaking#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "learning",
+    "subject": "languages",
+    "object_acted_on": [
+      "courses-lessons"
+    ]
+  }
+}

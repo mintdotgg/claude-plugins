@@ -1,0 +1,35 @@
+{
+  "name": "mint-daily-riddles",
+  "displayName": "Daily Riddles & Brain Teasers: Logic Puzzles in 3D by Mint",
+  "version": "1.0.0",
+  "description": "A fresh brain teaser, logic puzzle, or visual riddle every day of the month — with a real 3D object you can spin right in the chat. Includes 31 daily logic, math, lateral-thinking and observation puzzles with progressive hints (no accidental spoilers), 12 family-friendly riddles where the answer pops up in 3D after you guess, and Two-Truths-and-a-Lie 3D visual challenges. Track your streak and come back tomorrow for a new puzzle. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-daily-riddles",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "riddles",
+    "brain-teasers",
+    "logic-puzzles",
+    "daily-puzzle",
+    "trivia",
+    "word-games",
+    "math-puzzles",
+    "family-games",
+    "mind-games",
+    "3d"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-daily-riddles#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "games",
+    "object_acted_on": [
+      "problems-puzzles"
+    ]
+  }
+}
