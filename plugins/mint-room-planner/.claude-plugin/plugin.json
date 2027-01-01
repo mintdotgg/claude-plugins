@@ -1,8 +1,8 @@
 {
   "name": "mint-room-planner",
   "displayName": "Room Planner: Furniture Layout & Interior Design in 3D by Mint",
-  "version": "1.0.0",
-  "description": "Where does the sofa go, and does the wardrobe still open? Tell Claude the size of your living room, bedroom, kitchen, home office or studio, or send a photo. You get two or three layouts as a floor plan to scale and in 3D that you can walk through, with a check of doors, drawers and walkways. Drag the furniture yourself, in centimeters or feet and inches. Interior design ideas by style with real furniture to turn in the chat. Free, no account needed.",
+  "version": "1.0.1",
+  "description": "Where does the sofa go, and does the wardrobe still open? Tell Claude the size of your living room, bedroom, kitchen, home office or studio, or send a photo. You get two or three layouts as a floor plan to scale, with doors, drawers and walkways measured first, in centimeters or feet and inches. Interior design ideas by style, with real furniture in 3D to turn in the chat. Free, no account needed.",
   "author": {
     "name": "FKR Inc",
     "url": "https://mint.gg"

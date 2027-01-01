@@ -9,7 +9,7 @@ Games, stories, lessons and a room planner for the chat, with things that you ca
 | [Text Adventure & RPG](plugins/mint-text-adventure) | Claude is your game master. The chest, the dragon and the castle stand in the chat in 3D |
 | [Bedtime Stories for Kids](plugins/mint-bedtime-stories) | Your child is the hero, and the fox or the little tractor of the story can be turned in the chat |
 | [Learn to Draw](plugins/mint-drawing-coach) | An exercise with an object that you turn until the view is right, then an honest look at your drawing |
-| [Room Planner](plugins/mint-room-planner) | Your room to scale and in 3D, two or three layouts, and a check of doors, drawers and walkways |
+| [Room Planner](plugins/mint-room-planner) | Your room to scale, two or three layouts, and doors, drawers and walkways measured first |
 | [3D Icons & Clip Art](plugins/mint-3d-icons) | 2,000 pictures without a background for pages, slides and worksheets |
 | [Memorize Anything](plugins/mint-memory-palace) | Turns a list, a speech or a date into a walk through your own home, with an object at every stop, and quizzes you at the right time |
 | [Preschool Learning Games](plugins/mint-preschool-games) | A riddle, a guess, and the fox appears in 3D: letters, counting, rhymes and speech sounds for children from 2 to 7 |

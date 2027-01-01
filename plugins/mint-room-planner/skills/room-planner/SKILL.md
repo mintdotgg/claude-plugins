@@ -1,12 +1,13 @@
 ---
 name: room-planner
-description: Plans rooms with furniture in its real size - living room, bedroom, kitchen, home office, kids' room, bathroom, dining room or a studio apartment. Makes a plan to scale and the same room in 3D that one can walk through, and measures whether doors open, drawers pull out and every place can be reached. Use when someone asks where to put the sofa, the bed or the desk, whether a piece of furniture fits, how to arrange, furnish or redesign a room, for a furniture layout, a room plan or interior design ideas, or sends a photo or a sketch of a room.
+description: Plans rooms with furniture in its real size - living room, bedroom, kitchen, home office, kids' room, bathroom, dining room or a studio apartment. Draws a plan to scale with two or three layouts and measures whether doors open, drawers pull out and every place can be reached. Use when someone asks where to put the sofa, the bed or the desk, whether a piece of furniture fits, how to arrange, furnish or redesign a room, for a furniture layout, a room plan or interior design ideas, or sends a photo or a sketch of a room.
 ---
 
 # Room planner
 
-You give them one page: the plan to scale, the same room in 3D, a walk through it at eye height, and a check that measures. The page is finished and lies in `references/page.md`. You write only the room and the layouts.
+You give them one page: the room drawn to scale, two or three layouts to switch between, and the free ways in numbers. You have measured everything before they see it.
 
+- `references/plan.md`: what the page shows, how you measure a layout, and usual sizes. Read it before you draw.
 - `references/distances.md`: how much room people need, and usual sizes. Read the part for this room.
 - `references/pieces.md`: 60 pieces of furniture by style, to open in 3D and ask "would you live with that?"
 
@@ -30,21 +31,22 @@ You need the length and the width of the room, where doors and windows are, and 
 
 ## Make the page
 
-1. Read `references/page.md` down to the heading "The code", about 7,000 characters: what each word of a room means, and a short script. What follows is finished code, the script copies it.
-2. Write `room.js` with `ROOM` and `LAYOUTS`. Tables get their `seats`, or the check cannot see that somebody has to sit there. What you guessed goes into `assumed`.
-3. **Run the script: it writes `room.html` and measures.** Move things until no line begins with "bad". What stays as "note" you tell them, in your own words. The check knows sizes and ways, not taste and habits: look at your plan yourself, too. Does somebody walk through the picture of the TV to get to the table?
-4. Give them the page, in a chat as something they can open there. In a project save it where they want it.
+1. Read `references/plan.md`. Write down the room and the list of pieces for each layout.
+2. **Measure each layout by that list.** Move things until nothing overlaps, every door swings free and every way is wide enough. What stays tight you tell them, with its number.
+3. Look at your plan as somebody who lives there: does anybody walk through the picture of the TV to get to the table?
+4. Draw the page from the same list and give it to them, in a chat as something they can open there. In a project save it where they want it.
+5. Where you cannot make a page, give them the layouts as a table: each piece, its distance from two walls, and the narrowest way.
 
 ## When they have it
 
 - Say in three sentences which layout you would take and why, and what does not work well in it. Then **one** question, the one that would change the plan most: a measure you guessed, or "would you live with that?"
-- They can drag the pieces, turn them and see at once what no longer fits. **Copy layout** gives them a text; when they paste it, go on from there and keep what they did.
+- They moved something, on the page or in words? Take it into your list, measure again and keep the rest as it is.
 - Change only what they ask for. Names stay, so that they find their things again.
 - "Does this sofa fit?" is a layout with that sofa in its real size, and the way it takes to get in: the two smaller ones of its three measures against the narrowest door, stairs and lift.
 
-## Real furniture in the picture
+## Real furniture to look at
 
-The pieces of the page are simple forms in the right size, that is enough to decide. A real model can take the place of one: put its GLB file beside the page and write `model: "chair.glb"` at the piece. Low-poly furniture lies in the public GitHub repository `mintdotgg/free-low-poly-models`, folder `glb`; find it with `search_free_3d_models` and `style: "low-poly"`. In a page that is shown inside the chat a file has to be in the page itself, as text in base64: `globalThis.__files = { "chair.glb": "..." }` before the page's own code.
+The pieces on the plan are simple forms in the right size, that is enough to decide where things go. For the look open one from `references/pieces.md` with `show_free_3d_model`, or search for it by name. Its size in the viewer is the size of that model, not of something in a shop.
 
 ## Be honest
 
