@@ -757,6 +757,31 @@
         "hand-tracking",
         "3d-models"
       ]
+    },
+    {
+      "name": "mint-unreal-game-maker",
+      "source": "./plugins/mint-unreal-game-maker",
+      "description": "Make a game in Unreal Engine 5 step by step and play it on the first evening. Third person, shooter, horror, racing, survival, platformer, tower defense, co-op or a house to walk through: Claude picks the template, writes out each Blueprint graph with its nodes and pins, or the C++ class with its Blueprint child, and explains what is wrong when it fails. It helps with input, collision, frame rate, saving and packaging, and puts free 3D models in place of your gray boxes. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-unreal-game-maker",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "unreal-engine",
+        "unreal-engine-5",
+        "ue5",
+        "blueprints",
+        "cpp",
+        "game-development",
+        "3d-game",
+        "indie-game",
+        "game-maker",
+        "3d-models"
+      ]
     }
   ]
 }
