@@ -1,0 +1,26 @@
+# When something does not work
+
+Ask for the device, the version of the browser or system, the address (does it begin with https?) and the first red line. The end of `webxr.md` says how to see a headset's console on the computer. For what happens only on the device you need one sentence from them, or a recording.
+
+| What they see | Why | What to change |
+| --- | --- | --- |
+| No AR button on the iPhone | No browser there has WebXR, and no setting changes that | `model-viewer` with a USDZ, or a link with `rel="ar"` |
+| No AR or VR button elsewhere, or `navigator.xr` is undefined | The address doesn't begin with https (typical for the computer's own, such as 192.168.1.20), the page runs in the browser inside another app, or the phone has no Google Play Services for AR. In A-Frame, `XRMode` is `vr` by default | https, or `localhost` over USB (end of `webxr.md`), in Chrome or the headset's own browser. In A-Frame `xr-mode-ui="XRMode: xr"`. In an iframe also `allow="xr-spatial-tracking"` |
+| An error right after the tap | `SecurityError`: `requestSession` comes after a wait instead of directly from the tap, or somebody said no. `NotSupportedError`: the device lacks one of the `requiredFeatures`. A message about "webgpu": `WebGPURenderer` in a session on WebGL | Load first, and make it the first call in the click. Move the feature to `optionalFeatures`; `session.enabledFeatures` shows what you got. `WebGLRenderer`, or `forceWebGL: true` |
+| The picture freezes or stays black after the start | The loop runs on `requestAnimationFrame` | `renderer.setAnimationLoop` |
+| Sky or black instead of the room, or the room instead of the sky | Something covers the camera picture. The other way round: `XRButton` starts AR on Quest too | Web: hide sky and floor, no picture as `scene.background`. For a purely virtual scene `VRButton`. Unity: camera **Solid Color** with alpha 0, **HDR** and post-processing off. Godot: `transparent_bg` |
+| The model hangs in the air, sinks into the floor, or is 100 times too large | Zero is at the head (`local`), the model's own zero is in its middle, or the file is in centimeters | `local-floor`, or the height from the hit test. Zero point at the base of the model, export in meters |
+| It slides along as people walk around it, or `createAnchor` fails with `InvalidStateError` | There is no anchor, or the hit came from an earlier frame. Or the floor has no pattern, or the room is too dark | On `select` set a flag, create the anchor from the next frame's hit, then read it in each frame. More light, a floor with some texture |
+| The ring for placing never appears | `hit-test` wasn't requested or was refused, the phone isn't moving, the floor is shiny or white | Look into `session.enabledFeatures`. Show "Move the phone slowly". Quest needs no room scan for this |
+| Quest finds no walls and tables | The room isn't scanned, or `plane-detection` wasn't requested | Wait 3 s. If `frame.detectedPlanes` is still empty, call `session.initiateRoomCapture()`, once per session. In Unity: **Space Setup** in the headset's settings, and ask for the permission |
+| The camera can't be moved or jumps back | The headset sets it again in each frame | Move the group around it (`XROrigin` in React, `XR Origin` in Unity). OrbitControls off during the session |
+| On Vision Pro a pinch does nothing on the page | The input exists only during the pinch, and with hands on it isn't number 0 or 1 | Listen to `select` of all inputs |
+| The iPhone shows a page with a picture instead of AR | `rel="ar"` is missing, the link holds more than one picture, or the server sends the wrong type | One picture in the link, type `model/vnd.usdz+zip` |
+| On Android the model doesn't load in Scene Viewer | The file needs a login, isn't on https, or uses Draco, KTX2 or WebP | A plain GLB at a public address, under 10 MB |
+| **Build And Run** finds no headset | Developer mode is off, or the question about USB debugging is still open inside the headset | Put it on, choose **Always allow from this computer**, then pick it under **Run Device** in **Build Profiles** |
+| The Quest app opens as a flat window | XR is switched on only for the computer | **XR Plug-in Management**, tab **Android**: **OpenXR** and the **Meta Quest feature group** |
+| Controllers work, hands don't | The project doesn't ask for them, or hand tracking is off in the headset | Web: `hand-tracking` in `optionalFeatures`. Unity: the package XR Hands, and under **OpenXR** the features **Hand Tracking Subsystem** and **Meta Hand Tracking Aim** |
+| It stutters in the headset but runs well on the computer | Too many draw calls, shadows or transparent surfaces | Measure on the device, then change one thing. In React `frameRate: "low"` |
+| A tap on a RealityKit model does nothing | Two components are missing | `InputTargetComponent` and `CollisionComponent`, and `.targetedToAnyEntity()` on the gesture |
+| ARKit gives no hands and no planes | It runs in the simulator, which has no ARKit data, no immersive space is open, or a usage description is missing | `openImmersiveSpace` first, both descriptions in the target's Info settings, a real device |
+| People feel sick | Something else moves them, frames are late, or the whole view turns | Teleport, turns in steps, steady frames, and a part of the view that stays still |

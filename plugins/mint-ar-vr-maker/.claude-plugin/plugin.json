@@ -1,0 +1,36 @@
+{
+  "name": "mint-ar-vr-maker",
+  "displayName": "AR & VR App Maker: WebXR, Meta Quest & Vision Pro by Mint",
+  "version": "1.0.0",
+  "description": "Build AR and VR that people can try on a real device: a product in the customer's room from a link, a showroom to walk through, training with hands, a museum scene or a small VR game. Claude chooses the way with you (WebXR, Unity, Godot or Unreal for Quest, RealityKit for Vision Pro, a link for iPhone and Android), writes the code, sets real sizes and comfortable distances, adds free 3D models, and finds out why a session does not start. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-ar-vr-maker",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "webxr",
+    "augmented-reality",
+    "virtual-reality",
+    "meta-quest",
+    "vision-pro",
+    "visionos",
+    "openxr",
+    "aframe",
+    "hand-tracking",
+    "3d-models"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-ar-vr-maker#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "object_acted_on": [
+      "source-code",
+      "designs-media"
+    ],
+    "work_department": "engineering"
+  }
+}

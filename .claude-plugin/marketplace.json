@@ -632,6 +632,131 @@
         "3d-website",
         "rapier"
       ]
+    },
+    {
+      "name": "mint-minecraft-mod-maker",
+      "source": "./plugins/mint-minecraft-mod-maker",
+      "description": "Say what you want in your world: a ruby ore with tools, a boss, a magic staff, a minigame, a chair to sit on. Claude finds out whether you play Java or Bedrock and which version, picks the smallest way that does it, from one command to a whole mod, and writes every file with its folder. It knows what was renamed in 2026 and reads the log with you when something fails. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-minecraft-mod-maker",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "minecraft",
+        "minecraft-mod",
+        "data-pack",
+        "resource-pack",
+        "fabric",
+        "neoforge",
+        "bedrock-addon",
+        "papermc",
+        "game-modding",
+        "3d-models"
+      ]
+    },
+    {
+      "name": "mint-blender-scripting",
+      "source": "./plugins/mint-blender-scripting",
+      "description": "Let Claude write Blender scripts that fit your version, from 4.5 LTS to 5.3. Build a shelf from measurements, clean and export two hundred FBX files as GLB, make LODs and lightmaps, render turntables, put a button into the sidebar with an add-on of your own, or set up geometry nodes from Python. It tries one file first, checks the result by numbers, repairs scripts that stopped after an update, and has free 3D models to test on. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-blender-scripting",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "blender",
+        "blender-python",
+        "bpy",
+        "blender-addon",
+        "geometry-nodes",
+        "batch-export",
+        "glb",
+        "fbx",
+        "technical-artist",
+        "3d-models"
+      ]
+    },
+    {
+      "name": "mint-product-viewer",
+      "source": "./plugins/mint-product-viewer",
+      "description": "Show a product in 3D in your shop: customers turn it, choose color, material and size, see the price follow, and place it in their room with the phone. For Shopify, WooCommerce, WordPress, Webflow, Wix, Squarespace and plain HTML. Claude finds the shortest way for your shop, checks your GLB file, connects the choice with variant, cart and order, and finds out why a viewer stays empty, dark or without an AR button. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-product-viewer",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "shopify",
+        "woocommerce",
+        "3d-product-viewer",
+        "product-configurator",
+        "model-viewer",
+        "augmented-reality",
+        "ecommerce",
+        "glb",
+        "usdz",
+        "3d-models"
+      ]
+    },
+    {
+      "name": "mint-uefn-island-maker",
+      "source": "./plugins/mint-uefn-island-maker",
+      "description": "Make your own Fortnite island in UEFN and play it the same evening. A deathrun, a tycoon, box fights, prop hunt, an escape room, waves of enemies, a race or a town: Claude plans the smallest version that is fun, says which devices to place and what to set in them, and writes Verse as it is in today's version. It explains script errors, finds what to take out when memory runs over, knows the rules for publishing, and puts free 3D models where the gray boxes are. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-uefn-island-maker",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "fortnite",
+        "fortnite-creative",
+        "uefn",
+        "verse",
+        "island-maker",
+        "deathrun",
+        "tycoon",
+        "box-fight",
+        "prop-hunt",
+        "3d-models"
+      ]
+    },
+    {
+      "name": "mint-ar-vr-maker",
+      "source": "./plugins/mint-ar-vr-maker",
+      "description": "Build AR and VR that people can try on a real device: a product in the customer's room from a link, a showroom to walk through, training with hands, a museum scene or a small VR game. Claude chooses the way with you (WebXR, Unity, Godot or Unreal for Quest, RealityKit for Vision Pro, a link for iPhone and Android), writes the code, sets real sizes and comfortable distances, adds free 3D models, and finds out why a session does not start. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-ar-vr-maker",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "webxr",
+        "augmented-reality",
+        "virtual-reality",
+        "meta-quest",
+        "vision-pro",
+        "visionos",
+        "openxr",
+        "aframe",
+        "hand-tracking",
+        "3d-models"
+      ]
     }
   ]
 }

@@ -1,0 +1,37 @@
+{
+  "name": "mint-product-viewer",
+  "displayName": "3D Product Viewer & Configurator: Shopify, WooCommerce & Any Shop by Mint",
+  "version": "1.0.0",
+  "description": "Show a product in 3D in your shop: customers turn it, choose color, material and size, see the price follow, and place it in their room with the phone. For Shopify, WooCommerce, WordPress, Webflow, Wix, Squarespace and plain HTML. Claude finds the shortest way for your shop, checks your GLB file, connects the choice with variant, cart and order, and finds out why a viewer stays empty, dark or without an AR button. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-product-viewer",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "woocommerce",
+    "3d-product-viewer",
+    "product-configurator",
+    "model-viewer",
+    "augmented-reality",
+    "ecommerce",
+    "glb",
+    "usdz",
+    "3d-models"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-product-viewer#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "object_acted_on": [
+      "source-code",
+      "designs-media",
+      "websites"
+    ],
+    "work_department": "engineering"
+  }
+}

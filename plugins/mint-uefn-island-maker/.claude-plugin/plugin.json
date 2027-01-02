@@ -1,0 +1,36 @@
+{
+  "name": "mint-uefn-island-maker",
+  "displayName": "Island Maker for Fortnite Creative: UEFN & Verse by Mint",
+  "version": "1.0.0",
+  "description": "Make your own Fortnite island in UEFN and play it the same evening. A deathrun, a tycoon, box fights, prop hunt, an escape room, waves of enemies, a race or a town: Claude plans the smallest version that is fun, says which devices to place and what to set in them, and writes Verse as it is in today's version. It explains script errors, finds what to take out when memory runs over, knows the rules for publishing, and puts free 3D models where the gray boxes are. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-uefn-island-maker",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "fortnite",
+    "fortnite-creative",
+    "uefn",
+    "verse",
+    "island-maker",
+    "deathrun",
+    "tycoon",
+    "box-fight",
+    "prop-hunt",
+    "3d-models"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-uefn-island-maker#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "games",
+    "object_acted_on": [
+      "source-code",
+      "designs-media"
+    ]
+  }
+}

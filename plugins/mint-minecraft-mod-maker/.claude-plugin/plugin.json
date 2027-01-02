@@ -1,0 +1,36 @@
+{
+  "name": "mint-minecraft-mod-maker",
+  "displayName": "Mod Maker for Minecraft: Data Packs, Fabric, NeoForge & Bedrock Add-Ons by Mint",
+  "version": "1.0.0",
+  "description": "Say what you want in your world: a ruby ore with tools, a boss, a magic staff, a minigame, a chair to sit on. Claude finds out whether you play Java or Bedrock and which version, picks the smallest way that does it, from one command to a whole mod, and writes every file with its folder. It knows what was renamed in 2026 and reads the log with you when something fails. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-minecraft-mod-maker",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "minecraft",
+    "minecraft-mod",
+    "data-pack",
+    "resource-pack",
+    "fabric",
+    "neoforge",
+    "bedrock-addon",
+    "papermc",
+    "game-modding",
+    "3d-models"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-minecraft-mod-maker#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "games",
+    "object_acted_on": [
+      "source-code",
+      "designs-media"
+    ]
+  }
+}
