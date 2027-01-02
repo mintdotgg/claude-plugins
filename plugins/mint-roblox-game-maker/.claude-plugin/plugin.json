@@ -1,0 +1,36 @@
+{
+  "name": "mint-roblox-game-maker",
+  "displayName": "Roblox Game Maker: Obby, Tycoon & Simulator in Roblox Studio by Mint",
+  "version": "1.0.0",
+  "description": "Make a Roblox game you can play after half an hour. Say what you have in mind, an obby, a tycoon, a simulator, tower defense, horror or racing. Claude plans the smallest version that is fun, writes the Luau, says which script goes where in Roblox Studio, and adds checkpoints, coins, a shop and saving. It finds out why something doesn't work, and fills your map with free 3D models instead of grey boxes. Free, no account needed.",
+  "author": {
+    "name": "FKR Inc",
+    "url": "https://mint.gg"
+  },
+  "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-roblox-game-maker",
+  "repository": "https://github.com/mintdotgg/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "roblox",
+    "roblox-studio",
+    "luau",
+    "game-development",
+    "obby",
+    "tycoon",
+    "simulator",
+    "tower-defense",
+    "game-maker",
+    "3d-models"
+  ],
+  "documentationUrl": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-roblox-game-maker#readme",
+  "supportUrl": "https://github.com/mintdotgg/claude-plugins/issues",
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
+  "classification": {
+    "life_area": "games",
+    "object_acted_on": [
+      "source-code",
+      "designs-media"
+    ]
+  }
+}

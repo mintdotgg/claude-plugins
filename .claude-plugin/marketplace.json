@@ -532,6 +532,106 @@
         "arts-and-crafts",
         "3d"
       ]
+    },
+    {
+      "name": "mint-roblox-game-maker",
+      "source": "./plugins/mint-roblox-game-maker",
+      "description": "Make a Roblox game you can play after half an hour. Say what you have in mind, an obby, a tycoon, a simulator, tower defense, horror or racing. Claude plans the smallest version that is fun, writes the Luau, says which script goes where in Roblox Studio, and adds checkpoints, coins, a shop and saving. It finds out why something doesn't work, and fills your map with free 3D models instead of grey boxes. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-roblox-game-maker",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "roblox",
+        "roblox-studio",
+        "luau",
+        "game-development",
+        "obby",
+        "tycoon",
+        "simulator",
+        "tower-defense",
+        "game-maker",
+        "3d-models"
+      ]
+    },
+    {
+      "name": "mint-godot-game-maker",
+      "source": "./plugins/mint-godot-game-maker",
+      "description": "Make a 3D game in Godot 4, scene by scene, and play it on the first evening. First person, third person, platformer, racing, tower defense, survival or horror: Claude plans the smallest version that is fun, names the nodes each scene needs, writes the GDScript, connects the signals and says what you should see. It helps with light, navigation, saving and export, finds faults, and puts free 3D models in place of the grey boxes. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-godot-game-maker",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "godot",
+        "godot-4",
+        "gdscript",
+        "game-development",
+        "3d-game",
+        "first-person",
+        "platformer",
+        "indie-game",
+        "game-maker",
+        "3d-models"
+      ]
+    },
+    {
+      "name": "mint-unity-game-maker",
+      "source": "./plugins/mint-unity-game-maker",
+      "description": "Make a 3D game in Unity step by step and play it on the first evening. First person, third person, endless runner, racing, tower defense, survivors or a small game for the phone: Claude plans the smallest version that is fun, writes the C# scripts, says which object they go onto and what to set in the Inspector. It adds menus, sound, saving and a build, explains errors in the Console, and puts free 3D models in place of your cubes. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-unity-game-maker",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "unity",
+        "unity-6",
+        "csharp",
+        "game-development",
+        "3d-game",
+        "mobile-game",
+        "endless-runner",
+        "indie-game",
+        "game-maker",
+        "3d-models"
+      ]
+    },
+    {
+      "name": "mint-react-three-fiber",
+      "source": "./plugins/mint-react-three-fiber",
+      "description": "Put 3D into your React or Next.js site with React Three Fiber and drei. Claude builds the whole scene: a product viewer, a configurator, a 3D hero section, a story while scrolling or a small game with physics, in studio light and with a free 3D model in it. It knows which versions belong together, keeps phones fast, and finds out why a Canvas stays empty, stutters or breaks on the server. Free, no account needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKR Inc",
+        "url": "https://mint.gg"
+      },
+      "homepage": "https://github.com/mintdotgg/claude-plugins/tree/main/plugins/mint-react-three-fiber",
+      "repository": "https://github.com/mintdotgg/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "react-three-fiber",
+        "r3f",
+        "drei",
+        "threejs",
+        "react",
+        "nextjs",
+        "webgl",
+        "product-configurator",
+        "3d-website",
+        "rapier"
+      ]
     }
   ]
 }

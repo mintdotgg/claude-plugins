@@ -25,6 +25,10 @@ Games, stories, lessons and a room planner for the chat, with things that you ca
 | [Woodworking & DIY Plans](plugins/mint-woodworking-plans) | Cut lists, lumber shopping lists and step-by-step furniture projects with 3D reference models |
 | [Daily Riddles & Brain Teasers](plugins/mint-daily-riddles) | Daily 3D clue puzzles and brain teasers: turn the object to spot what solves the riddle |
 | [Origami & Paper Folding](plugins/mint-origami-folding) | Step-by-step paper folding models with a 3D reference to turn from every angle |
+| [Roblox Game Maker](plugins/mint-roblox-game-maker) | Obby, tycoon, simulator and six more: the smallest version that is fun, which script goes where, and saving |
+| [Godot 3D Game Maker](plugins/mint-godot-game-maker) | 3D games in Godot 4, scene by scene: nodes, GDScript, signals, light and export |
+| [Unity 3D Game Maker](plugins/mint-unity-game-maker) | 3D games in Unity 6, step by step: C# scripts, which object they go onto, and errors explained |
+| [React Three Fiber](plugins/mint-react-three-fiber) | 3D product viewers, hero sections and small games inside React and Next.js |
 
 ## Play a five-minute case
 
