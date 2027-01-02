@@ -21,6 +21,7 @@ Ask for the phone, the browser and the first red line in the console. Faults in 
 | Shopify: "Failed to convert model to USDZ format" | Mostly Draco compression | Export without compression |
 | "setMeshoptDecoder must be called" | Meshopt compression, which is off in model-viewer | Export without it, or set `meshoptDecoderLocation` before the library loads |
 | No AR button | A computer, no HTTPS, an iframe without `xr-spatial-tracking`, Firefox on Android, or a browser inside another app | Test in Safari and in Chrome on the phone itself |
+| Android: AR opens and closes at once | Google's Scene Viewer, out of order on most phones since October 2026. Google is working on it, so look up whether it is back | Your own viewer with `ar-modes="webxr quick-look"`, opened in Chrome. Shopify's built-in button can't do that |
 | iPhone: a tap on AR does nothing | KTX2 textures, a fault in model-viewer 4.4.0. It was repaired in December 2026 for the version after it. With a USDZ of your own: the server sends the wrong type | JPEG textures, or a USDZ in `ios-src`. Type `model/vnd.usdz+zip` |
 | iPhone: glass is solid in the room | The automatic USDZ doesn't know `KHR_materials_transmission` | A USDZ of its own in `ios-src`, or glass as plain transparency (alpha blend) |
 | Android: the wrong color or a missing part in the room | Scene Viewer loads the file in `src` again | One finished GLB for each look, and change `src` |

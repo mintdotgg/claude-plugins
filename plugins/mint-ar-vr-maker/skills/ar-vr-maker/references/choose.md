@@ -21,7 +21,7 @@ For a web page in a headset: A-Frame if they have never programmed (one HTML fil
 | Device | WebXR in the browser | Without WebXR and without an app |
 | --- | --- | --- |
 | iPhone, iPad | None. Not in Safari 27, and the other browsers there use the same engine | AR Quick Look with USDZ. From iOS 27 the `model` element shows 3D on the page |
-| Android phone with Google Play Services for AR | `immersive-ar` in Chrome and Samsung Internet, with hit test and anchors. Not in the browser inside other apps | Scene Viewer with GLB |
+| Android phone with Google Play Services for AR | `immersive-ar` in Chrome and Samsung Internet, with hit test and anchors. Not in the browser inside other apps | Scene Viewer with GLB, out of order on most phones since October 2026 |
 | Quest 3, 3S | `immersive-vr` and `immersive-ar`, with hands, hit test, planes and anchors that stay | |
 | Quest 2, Quest Pro | The same, but Quest 2 shows the room in gray. No longer sold, and their last new system version comes in March 2027 | |
 | Vision Pro, visionOS 27 | `immersive-vr` only, with look and pinch | Quick Look, `model` element, immersive environment |

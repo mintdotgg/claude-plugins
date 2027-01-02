@@ -11,7 +11,7 @@ Versions today: three 0.188, `@react-three/fiber` 9 with `@react-three/xr` 6, A-
 
 ## One thing in the room
 
-`<model-viewer src="chair.glb" ios-src="chair.usdz" ar ar-scale="fixed" camera-controls alt="Armchair">` opens WebXR or Scene Viewer on Android and AR Quick Look on iPhone. Without `ios-src` it makes the USDZ itself, without animations. `ar-placement="wall"` is for pictures and shelves. `getDimensions()` returns the size in meters. Scene Viewer takes only PNG and JPG textures, so keep Draco, Meshopt, KTX2 and WebP out of this GLB.
+`<model-viewer src="chair.glb" ios-src="chair.usdz" ar ar-modes="webxr quick-look" ar-scale="fixed" camera-controls alt="Armchair">` opens WebXR on Android and AR Quick Look on iPhone. Google's Scene Viewer is left out: on most phones it has closed at once since October 2026. Without `ios-src` it makes the USDZ itself, without animations. `ar-placement="wall"` is for pictures and shelves. `getDimensions()` returns the size in meters. Keep Draco, Meshopt, KTX2 and WebP out of this GLB: Scene Viewer won't take them when it is back.
 
 **A box for tonight:** write it as a `.gltf` text file: one cube, its data as base64, `scale` set to width, height and depth, moved up by half its height. It works as `src`, on iPhone too without `ios-src`.
 

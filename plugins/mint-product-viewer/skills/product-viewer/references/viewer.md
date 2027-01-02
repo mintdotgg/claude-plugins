@@ -45,12 +45,12 @@ For model-viewer 4.4.0 (October 2026). Shopify's built-in viewer is older, see `
 | Device | What opens | What arrives there |
 | --- | --- | --- |
 | Android, Chrome, with ARCore | WebXR inside the page | Everything you changed |
-| Other Android | Scene Viewer, Google's app | The file in `src`, loaded again: no changed color or size, no `extra-model` |
+| Other Android | Scene Viewer, Google's app. Out of order on most phones since October 2026: it opens and closes at once | When it works: the file in `src`, loaded again, without a changed color or size |
 | iPhone, iPad: Safari, Chrome, Edge, Firefox | Quick Look | Without `ios-src`, a USDZ made from the current state. No animation, and a color laid over a texture gets lost |
 | Firefox on Android, Google app on the iPhone, browsers inside other apps | Mostly no button | Write there: "Open in Chrome or Safari to see it in your room" |
 | Computer | No button | A QR code with this page and the choice in its address |
 
-So phones are safest with one finished GLB for each look: change `src` (and `ios-src`, if there is one), and everybody sees the right thing.
+So set `ar-modes="webxr quick-look"` until Google has repaired Scene Viewer: no button is better than one that fails. And take one finished GLB for each look: change `src` (and `ios-src`, if there is one), and everybody sees the right thing.
 
 - Your own button: `slot="ar-button"` with the words "View in your room". The default is only an icon.
 - A button in Quick Look: `#callToAction=Add%20to%20cart&checkoutTitle=Oak%20armchair` at the very end of the address in `src` or `ios-src`. The tap arrives as the event `quick-look-button-tapped`.
