@@ -29,8 +29,9 @@
   "classification": {
     "life_area": "games",
     "object_acted_on": [
-      "source-code",
+      "code",
       "designs-media"
-    ]
+    ],
+    "work_department": "engineering"
   }
 }

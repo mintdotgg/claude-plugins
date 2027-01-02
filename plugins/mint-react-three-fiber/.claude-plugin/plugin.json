@@ -28,8 +28,8 @@
   "termsOfServiceUrl": "https://docs.mint.gg/terms-of-service",
   "classification": {
     "object_acted_on": [
-      "source-code",
-      "designs-media"
+      "code",
+      "websites"
     ],
     "work_department": "engineering"
   }
